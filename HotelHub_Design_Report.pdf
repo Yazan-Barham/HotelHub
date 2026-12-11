@@ -1,0 +1,10838 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (HotelHub \174 Design Document)
+/Subject (Legacy diagnosis\054 UML\054 design patterns and verification)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 21
+/Kids [ 4 0 R 10 0 R 16 0 R 18 0 R 20 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R 52 0 R 54 0 R 56 0 R 58 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 62 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 832
+>>
+stream
+Gatn$=``:N&BE]('`48015[@CnfroW1.+_BVL?RE"+iT,Ok?P%I/?Mk+XW;'Bu]pOU]'Z\FsRa9jrj(QcN&8'S6lgM'VZlbL)<<'#bhgG&p'lL0e=(2m+q7^KlY_cJI.F$,Gfbkbl"-`YWR>PN0Br#Lm.??h8gEpfgKAA1=8(@1-"M.IWWJV0S&E_,5Tu`";$7(X"Xf+=5iWf7/%7`2N]IT,mQgtobdcu#o?4@<1.Z)\O,SSWpm\<e]X]<l/hd0#QY!k>6,6VG0aAa%<Rl:EYoM^Ff+cAV=N8QO22Yf4(b(P&+9`g[M:+&eSsWg[ZIYbdKXjBM^t>F\V;AV8@=_Cl_MU1=d2b_dLaEBl+2IT)<VBH%,e9:IOFpuWi)lJ)1os-XjdkM=i4\^Ic\SHH54buSl7XP,k3?;Wh_[s?Y@t8.$j:@=8NE-QF3(I4\kZ.S5MSSP>X'l+g,TdjqVWnqJHdR)iQI9b&eI4k2*K%ACs0Lr\cp^R;BrWk0Z['@EXtRoJ6r7*QH"aashV8Ck!Eo5o<=Wl:g1tpY<]78:^O27GoLNjL]A(KnPRU^*sM-M79mlY=p^%4=QXSg<:\T[+2O%Ve5O0(=nL0VRMcsbh=85W</8uY6nK<;hb7j`9AdG]`s\f]m1MtPs\Njg"-mP94MiG&TKWNLA)!;gV/E(=U90Woc$4Vc2<1jF]Bg4AF=&=j_!Ws?#D6$Nia<4OVSl^7q9GY+5=-H@Ja;Vg&Y+<[cbZm]R5ep"_I;uh`t!9NA%cQN2'd&3U6^]\N'o2oP,5[@,.A[S$ca=l1eq'EdO6Xk7?ongbX3]q+;U8!CQ#l=bY]2~>
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 12 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2386
+>>
+stream
+Gau0EgMYb*&:Ml+%'VDQ,--OLr@q$q2N+Bq`pNm3qSGe1bsW2XPjC5V^I-G8k\d3GW#(15LUS/HS22ss#l+0<k&4Q,]UcmlHNJl;C^q`_6C;&rjm9qW'0f)fn3T?2_a$G=N)EK1'/P=D+_F@)dHqWa-em1h(m<,;dPOU*<l*kgq:uJ)i=)kB5Fc).L$@4Rm.(A;?(HK?F?@1)^4Fr>b^R$Qe!MHoGU0"d8ALuGMUU2i9N*N&#e]qD_,8tqI`ED4W'N8bRQ$7kInlLOE>EkWSrm+,0s1N@m"Yon>)"c(Y75+QQtW<CZR(Bi03J2^"g934MR/TbE%g=JW##oeV1S;M`JRU((,Z1p(N<S5jhXq)MEgT8&"bVr^/7KAD#+B\d$f4g$G!l(3@H>Wh52N8hK!2Y0N)k5Mb;(%Hj7#fU1AS)1XQ<,A0KU"QAoS9SsT!S>/bO=T[Lht>-!"aA/g)/XV%7lSOb>_c0&-ZMRQ5]1nJ4=^[SRBC$LI[e6AApR8;5G>Gq^FR/"\J2,4DjK$]C&";n]arWlE/Z/RJ;*EUa_h7.u]WA?0K[\LLZ/t^g.]e$uAh6\:3p85h!bKJ?k_2`sa_(F$+P!IH'DZ^kC`4dA1[(eTE2jW2A?c1*<Ce)"lZmgY?[79PLh?,:YpoFmP;U=if&51g#DhAN-kV"La?6IP=i5VF!:]q*B?]ae\8ORVW\2m?'oap01f_WMhOs'k#cG^-7K(ts=]IZ/2s".c\.6VL\3;S?2?-'V)Pco-l-iq"VW(.@,>@+Ol>+,AhnRNm/KT%&t8<^podF=)/,^kn/05jt;(0l+q(nTZe1TV'mG8Qsd9tn;$m92sMec[kd3f9dW-Jj<94E;YAO.)[/68g[&<''q/4,6MpF`ia"=3dKTMe1YYP<cLYgHHr7,rVjSkUH:aWHO9>/eBphR,$F6j@c(/2E#<^P'"JD.rI>^C:FLOL703kI1ghYd.X[.>ZQ[\[T@%09LL>`B<1JL"chu2#"ja/@#[a#2EC21,e=[S1#Be.W`)mggpF`JB%;>9X!RJ>DRN<B`m3']4n/6$A,S*j$h7J27U2<Sr5<>_YuZHr[SDWa*\KJ-n<&Zs@M'1lOhc('^skRq14GP+UL^3(KH]h-SO2=u@Bqf4^jM":0qOmuYBnuulWPWM_dHRqO_^SiFkPB#'9.MHRnJ4AXcuRT$.Q%F]?eG.V]$<lf@ID]?CtMfZK]htPFB3[DD+27(g=98fS2!cD*;M,d\<.(kQBD8<sYl8'sCgM&POdd.:@jMN6MaXl:&'Apik,QJ$rVK#2,_kN'S-c[mM\?@0QmF%&-UD-s?S"#*J[Wa,Yl*gR<$gGmnkm%[W2O[BiXPB4\g.V,,D_I_$VFD9pe"IG[Z]*/M9:OGn7S.b4r0pP>b%ZWP6+WjS.PYfXFX[GuA(+ZYd)A(A]NKRch"45R'C)A>$j]h#s'h.m-=)*&Bm8NMg$M^>D?48-&JHfl-N-WV15-T#=6G`p3gG*IakX*4L2$^;NI\cKh*XtWA/P3^("8)[Tk$R&P/c='S,"X:W7KbS!&qmio+A1Qdd2bT19S](.s:QM_C*+M&:P!bZ1C<8R!C4c_tCj5XR;6Cl;aS?/P4`0^_XbZP6b%M&?]]-hj3G9(-ci8T.l0*ta6q,r/!23')8dG<#:$(dtB6]dmG8OV*AUZX)e<Q?&T+-[f;",UrZ)2RgjB,=5h#9nM5-jpcC+SZ4X?VY<VL5*4@\3a?8@Y,&((uYn[r]g:&h?a71Pg@07uA+hM&RJ:8)@EVg!4m\P,E96et-`Fc2qRVK>!FDn>1$RX-HY/-GHn5m=raZnpAY``pp.LU8r0#`Q*4pOJ@q#)Sb/h[!3ETM7.EED7IDsdjZ5OD<u^>TBd<+rN*p%lad#QU2hg8)c^.raEB\<eo&JdiSN>WUt\0'f+#bV:U/1=:@`AL=?6gPZ0*]2HF@1GqL5e>A@9';a#KuXl`=mL4N]k-:=o6-k1]JNTs%fLoRY/EZ2$^%R+I[n/=[Hd&@.^JY-?dNrM.&7#X:6sIYe)I+`nRgL]$'lF6hTPGHI)KY'5/<,=UR]D08Is=bA$V1R@=,'$j<iq$bNC=KV:soj63gN;aL*%k!rtX$B#@dNHFG(8(:5q!Q%V(SpQ]>QIq)jf!#E@;<B%\'*ZEp@j;&K*E-uf>qj=C"RR_lXHdH2XJ$B/[<cA)g:'2.bO!o%D-M!jm2Q-s(s+mNRIT@eKoe&Mgi8)GSma(j8JZo8kcjGp?d?tc^6(hj+pMbVVe?u7a!L?fl,WBfCEU@qEY<l@.1nE0J[k4rG*?n^R5PD[%Z/r/cF,[j6c4(qW!pO!-!\MGF-dZ&"he9mDYE]b>5IXG=A^KUrj+HoF:;>UdbCQ,>N]LmCRQjE:PZ)h9Ks~>
+endstream
+endobj
+12 0 obj
+<<
+/F1 13 0 R
+/F2 14 0 R
+/F3 15 0 R
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 12 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2152
+>>
+stream
+Gau0EgMYb*&:Ml+%!H"57B/tEXNP+BH]^.%m4M3X08r<Rb"ABY;T\e(G=_!c(UXloh&(u"?A??XkAWu3!uF1nrgT2Rn)s3._?5k7Hi[R3">ITAoD+O/7d`*n_$SmF%XdsA'1/?u*pG9[4AU1k*R],IEj)klKFfH4'?<ZQo+ECB:;4s2"Q$u>q;o`_2jf#_c-L=em/#f6j5''Jp'0Z?0`T<)*/>f.K&]Qs&pW=GD]6Wh2)'m;^qT8j59G+g%Ki=XOY86+KkQj(PZKWD)O=OdI6Y%6P0W=!`!XNm&so6rD(,<9Lg9==KcL525BUuB3$>m,@glYf@.>&e;kL4X)``)R`5>[*c:Nuj`0b\1#f$!PI;_Wb/b=WDaG+k8ng`[+0`?:+/`U9LeO[HDB!)VH#75Qn2&A;#$o*_b+:*aZB5cQ,%&]aX=))8U7mlTfL/X:#/Y##bB<^]c?S["k(C\uAbN+On3sY;-i0Qq/<:blsPrnAs#jlt;7!?M_Vg6!lJ@nMG29pp-0Ip:'FCS&Ec?V]%gH@P]SGpst:3e/<pP)ZsgGq_3IN5b!)O9tLU@7kh6k9q'<O'[PI1hRF_2jflp)48_TBmK^MG%"*dY]Y[m6&fE$Ldi</ok!'OKl0c23g2A@?a'l+*Iq)f!D@E7'H+hZFjeK/2k1[C!@33!OnQOpYq-(qERK1c\,=:S<l&cAus.Z421H3)-^UE!+(4]0u;@KM:Ub7)s8^S'@&"urQsjYp"J)^fU;/rm@!YT8N'94\p@hn^p*PZK+./qB@idDhi*`T-[YCef=d`F49:DLKToLPQQVai]%@!O>S[]JZV'pT$H[(:9F6t5"T""g7)qr:Wi:ZVYBdHZ.1CsH,K43LUhIVrdhT!NH*oIWr;[oD.S',H'IGS&!6]CVGg!hO(9L);99SPRC)R\%1aZH?PC3c/Itdd8q*/4G0CL85'N(%4KTE1h_+6[q0dq1EJHc8\)/h2^%-n4?@U8.G'?<W`On,B4psg.XV#QIum_BlN'V$Z4]Nt-a+u-3@\\acq.A5.<EQK`>):]_sahE-@;r(_Nl[(sS!!T>7""o5=c>:HjRTDlQRh.N%U;ZnbO5YAL>;3.!-(L4]CT1]D(NdPM;#Ok4&,tXAf-Q]f'qj)#"'bj2#F%iKDPEAVL7W)+YYi[(7VbdCN+agbe!q5nqkg/D[_,X^a$Y)"DB"K-#.tc6k[?Ykg%3ZLff<O;[X21mc0e\dLpuSE!RtRS=jjd2X]9hj8mHbKotZ,Wm<rCYCeV@+2>*O@kr>K<2&Ef@5Sk&3D+]`'?AXeO\\+QupW4N>EP1sfs(5O,#6s_!:_BDgA3oeCeXETpQXGQR6I\JD<:grBLY2BlJAqb5$n3at3%)r`:sj:pYup)q.9^FpSupLI$og?<6RlgZ[kdAmc*<n,XAC?mJJfDn$T@?3O;i&PWht.\c__a)dLN2AA5q77CsP65gTtUW*0R3LR>RjmR7WinnSbL?>\D\.NdAV1068WBX;nVCbTBf%cl>WH>4'`<1RMF,bO)O?\B;/%@T1$ggOQ]8e_+FW,V(%5Eq_:]M/E:Qca_Q5^d..uIPO%cd,<JU8@h(jp+Cf-.L+53_#mQ&$R7cdcEM$(*ZH9Q%Mp0g8eI]_bq1NqVU_E\:79IR!+5Z6hMeGXpCGAnY92I=h7^D73K_1?10DLp5.Xb!.5kPcRb(gL;:R=uE6e\9n/Um3qcTAbClJg?29<sKViI3&b7'o(93R-;J.'//fO\L=WNb#aQDO[g^Mqmh.-B+rDBdV^g@3EL<nBCb0."7uLU]M.[tdV!W'a9_5!?0N@;70mde9-+q#WM;gIp5\I2Cs5c-,'NC75Tnd$eD4e"Xs'^XFfq!Y_VcmUmYi^u*0W7pQUO!B@?V&21u"\L[W!H0"`T4SLe2j`$?\?43.b.bChB[u+IlU"*\/+`ktE=6bC?>2?&ZQ0PcX10:DTV((W.buL`CD$mjhI48p]l??/u!pqU(#"Li6bX"CI;A,Eroc-U&Br"DPZRc!U5@[P$FjRC=&?2_s8C'@gg7WP!b*GDXf_#nsHuh75"B0_]4P[=0)o#q(4Zc5=>O%gYl>D'"F7o2h!%qCSBBQVebE$UcGP_"+r8W1jHN0iA.jS:(Y.ANKER^tKo*D*5`ccdR4rjM+:37%$~>
+endstream
+endobj
+18 0 obj
+<<
+/Contents 19 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 12 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1706
+>>
+stream
+GauHL>>sNP'RodXSFQtl\'=lW;tGOVW)]e&'";Ujg"L1-"$IuF-JagChs]f)#iH-O:+\)_,"[!.kOP24S7mP/Dqk1bF+B/Oc9Krh4-3.Pp4rsq!;aeLYsQWp+s<Hl7\6YFh:Q_?S/n"L%bS5CiY&0BK%KDPF>&.u[R_+O&L9AY5'A"\ke]=gqH)Lr:GD]'9_u6F]BNYXh%+FY-]i_1jKo,O![mVkfY/#G2A!q&K.,@RFs7C^\g7&7YTI\3PBk7e9_ha:JJY!A$jsFr$'Ta;r"Q0u)L)..W/eJUmFh[q7D>E@"0(Jk-<-Z>b;h'qS[7sF(Gh`1P\5*^1Tjb_Q@(^H51Qr1TMJ:']Kr&I_CP\,_nZZ-8C.$>CRl-Nbq*%mc-U`qF[A#il3u=(VCRb&.T6Nr-OA[7.$i];K$IIi\@`C4M+pI1dE.\O^Z1g%#)pKVD$B];)hHp81W9!;6q@n/DacO-*j1M1m6qRC?MG;iJb]>u!t<Gnl)SfJ+X42]^qq>1NP$?!&4Z?W3q@Y*UWuT-R!&\o0,]3VF\8naEe0>oFcOe.7jidIIuR4]rHfrHaR?-VbY%e>10'T1P-SQcp15MR@cFj7faYPd6>Zj+;5c'(XKh$nm.V/S2u+Y-3CBPhR]44jS"a^WG<dNEF%.WV,*=;GOAHIpQnbn\2e;#+:DnFi-(h?O>NF5CKUaN&Shq1TSR23F.?+"62)"WNWlu[\PtRr.a"93q1)OXj0/J8F"'SA@V-,-2+DsXb;M,RkV.D^>U9_Ll-C\d&XDNq:-buJ)p!IYrJ`G00'2+8fe[oq2d^%r[1a=X[q-Rpg&,ePUVIgjU!mNUM_._29Ai)l3qMMAoBh"q0EZ[/dh^.\0([K,)V^<9SNqq1f[Ssn$<tB!36-Il$rS"H`Hu7*o_<TWrXnm:5Kp516a1_AjMa@C<\"=5qIfj5:)^)q_&rL;j^A7[1\&'R.Ho>'s*AjtkEu:7&5#&"U0GPn4V)Y\^QFCXq_0^B.&21J!#'ougP8l^)*fBIuA*iW?EMYEkJuhE-^buAqO)8q8eeHcBC!!Y[j:'%-4u%1fRsaCaV!gj4)asS7NYcE[Ga#:o?lO@CeNVpWD-H\_.areOQWtHB*-F#6bch,T19^A.>rF3%8N(@R^1$kt=Kmr</d_YC;2mAQ,`5fp<B-sp(#XCke,7<g5]]d;b-[iXEEI5R@fLcM0$-fY&d<WEB7b3)DE;O?co)XfF>N9:\;r.VF3=W^1dtJHG^^$H96kOHp>igA<dP/[MEfRu1E9b#Sg/@o-2o&BDE9J0\i&iNOR9]+G=n/&11"A0V^3\Jm9>e7"YX%X?lcC+3DmF<dYT,ZWuZL5+>]l'_9IY`b1^9h_?kjS&ZA;(X>h3OF;[W,XNd0%$QPHZ'+'/1'67LQ^tk[PlK0PJ`")K5Q5t=jq;2G=Aj0sa@ApPD?1;"#.2^OLFl]R-ET.DI:K/An6S4^RY,'LD9;;nVQ8fEkXF3(GVhh@?1a=i@<JH.3d.75g17BC`-1tqph&Un<qsgH4&X3dT4YnnlC<-DbMp+P^W0H?VeejY7-o&7\e@ZeU4**1ZfARKDGT?FmYp'f`he::63^Iag2KN-%T2<E*Ekl.fbGDn<_=/1:cri,"hXMZ#EoQ44c'@VlUd)A<][3bpIsV(Pc.*j,mOoZ#qfg-l8RM?b_j[=WA#P<7"Q9`)bM,'"NrB&u-W(u~>
+endstream
+endobj
+20 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 24 0 R
+/Parent 2 0 R
+>>
+endobj
+21 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+22 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+23 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/Length 6535
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+698 836 m
+710 836 l
+710 840 l
+750 840 l
+750 836 l
+758 836 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+748 840 m
+758 836 l
+748 832 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+467.6 756 m
+467.6 750 l
+470 750 l
+470 640 l
+467.6 640 l
+467.6 632 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+471.6 642 m
+467.6 632 l
+463.6 642 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+758 776 m
+750 776 l
+750 780 l
+710 780 l
+710 612 l
+698 612 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 608 m
+698 612 l
+708 616 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+410 612 m
+400 612 l
+400 610 l
+360 610 l
+360 612 l
+350 612 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+360 608 m
+350 612 l
+360 616 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+698 594 m
+710 594 l
+710 590 l
+750 590 l
+750 594 l
+758 594 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+748 598 m
+758 594 l
+748 590 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+640.4 632 m
+640.4 640 l
+1100 640 l
+1100 616 l
+1106 616 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1096 620 m
+1106 616 l
+1096 612 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+758 552 m
+750 552 l
+750 550 l
+710 550 l
+710 520 l
+360 520 l
+360 552 l
+350 552 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+360 548 m
+350 552 l
+360 556 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+1163.6 552 m
+1163.6 540 l
+1160 540 l
+1160 420 l
+1163.6 420 l
+1163.6 408 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1167.6 418 m
+1163.6 408 l
+1159.6 418 l
+S
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 756 288 100 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(hotelhub) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 816 Tm
+(package) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(Main and Hotel) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 756 288 100 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(hotelhub\056ui) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 816 Tm
+(package) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(ConsoleMenu and AcceptanceScenarios) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 532 288 100 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+62.7 583 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 611 Tm
+(hotelhub\056model) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 592 Tm
+(package) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 583 m
+350 583 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 568 Tm
+(Booking\054 Guest and Room) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 554 Tm
+(Factories\054 states and repositories) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 532 288 100 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 583 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 611 Tm
+(hotelhub\056service) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 592 Tm
+(package) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 583 m
+698 583 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 568 Tm
+(Booking\054 payment and report services) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 554 Tm
+(Commands and booking listeners) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 532 288 100 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 583 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 611 Tm
+(hotelhub\056pricing) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 592 Tm
+(package) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 583 m
+1046 583 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 568 Tm
+(Pricing and refund policies) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 554 Tm
+(Price calculators and decorators) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 552 288 80 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 583 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 611 Tm
+(hotelhub\056payment) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 592 Tm
+(package) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 583 m
+1394 583 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 568 Tm
+(PaymentGateway and adapters) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 308 288 100 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 359 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 387 Tm
+(com\056thirdparty) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 368 Tm
+(package) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 359 m
+1394 359 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 344 Tm
+(PayFastClient and GlobalPayGateway) Tj
+T*
+ET
+1 1 1 rg
+n
+713 781 34 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 719 786.4 Tm
+(calls) Tj
+T*
+ET
+1 1 1 rg
+n
+814.062 641 112.276 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 820.062 646.4 Tm
+(charges and refunds) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(PART B \057 PACKAGE DIAGRAM) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(System overview) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(Main wires the repositories\054 room factories\054 booking services and console entry points\056) Tj
+T*
+ET
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 47.14 Tm
+(The following pages show the Java types by package\056 A reference box repeats a type defined on another page\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(HotelHub  \057  Part B  \057  Class diagrams) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(01 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+25 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 26 0 R
+/Parent 2 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 16145
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+410 720 m
+360 720 l
+360 338 l
+350 338 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+360 334 m
+350 338 l
+360 342 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+758 772 m
+750 772 l
+750 770 l
+710 770 l
+710 771 l
+698 771 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 767 m
+698 771 l
+708 775 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+758 520 m
+640 520 l
+640 380 l
+640.4 380 l
+640.4 366 l
+S
+[ ] 0 d
+0.32549 0.435294 0.52549 rg
+n
+758 520 m
+750 525 l
+742 520 l
+750 515 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+815.6 436 m
+815.6 430 l
+820 430 l
+820 380 l
+710 380 l
+710 106 l
+698 106 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 102 m
+698 106 l
+708 110 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+867.44 436 m
+867.44 430 l
+870 430 l
+870 380 l
+867.44 380 l
+867.44 366 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+871.44 376 m
+867.44 366 l
+863.44 376 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1046 520 m
+1160 520 l
+1160 380 l
+1163.6 380 l
+1163.6 366 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1167.6 376 m
+1163.6 366 l
+1159.6 376 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+988.4 436 m
+988.4 430 l
+990 430 l
+990 380 l
+1060 380 l
+1060 106 l
+1046 106 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1056 102 m
+1046 106 l
+1056 110 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+936.56 436 m
+936.56 430 l
+940 430 l
+940 390 l
+1100 390 l
+1100 106 l
+1106 106 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1096 110 m
+1106 106 l
+1096 102 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+1106 768.6 m
+1100 768.6 l
+1100 770 l
+1060 770 l
+1060 772 l
+1046 772 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1056 768 m
+1046 772 l
+1056 776 l
+S
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 686 288 170 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(Guest) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(\053REGULAR \072 String \173static\175) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 778 Tm
+(\053SILVER \072 String \173static\175) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 764 Tm
+(\053GOLD \072 String \173static\175) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 750 Tm
+(\055MEMBERSHIPS \072 List\074String\076 \173static\175) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 742 m
+698 742 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 727 Tm
+(\053Guest\050String\054 Email\054 String\054 String\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 713 Tm
+(\053name\050\051 \072 String) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 436 288 420 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(Booking) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(\055id \072 int) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 778 Tm
+(\055guest \072 Guest) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 764 Tm
+(\055room \072 Room) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 750 Tm
+(\055dates \072 DateRange) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 736 Tm
+(\055extras \072 BookingExtras) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 722 Tm
+(\055total \072 Money) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 708 Tm
+(\055state \072 BookingState) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 694 Tm
+(\055payment \072 PaymentReceipt) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 680 Tm
+(\055refund \072 Money) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 666 Tm
+(\055refundedOn \072 LocalDate) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 658 m
+1046 658 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 643 Tm
+(\053id\050\051 \072 int) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 629 Tm
+(\053guest\050\051 \072 Guest) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 615 Tm
+(\053room\050\051 \072 Room) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 601 Tm
+(\053dates\050\051 \072 DateRange) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 587 Tm
+(\053extras\050\051 \072 BookingExtras) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 573 Tm
+(\053total\050\051 \072 Money) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 559 Tm
+(\053state\050\051 \072 BookingState) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 545 Tm
+(\053transitionTo\050BookingState\051 \072 void) Tj
+T*
+ET
+BT
+/F3 8.75817 Tf
+10.5098 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 531 Tm
+(\053recordPayment\050PaymentReceipt\054 BookingState\051 \072 void) Tj
+T*
+ET
+BT
+/F3 7.570621 Tf
+9.084746 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 517 Tm
+(\176Booking\050int\054 Guest\054 Room\054 DateRange\054 BookingExtras\054 Money\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 503 Tm
+(\053payment\050\051 \072 PaymentReceipt) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 489 Tm
+(\053refund\050\051 \072 Money) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 475 Tm
+(\053refundedOn\050\051 \072 LocalDate) Tj
+T*
+ET
+BT
+/F3 7.701149 Tf
+9.241379 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 461 Tm
+(\053recordCancellation\050Money\054 LocalDate\054 BookingState\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 626 288 230 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 835 Tm
+(BookingBuilder) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 816 Tm
+(Builder) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 807 m
+1394 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 792 Tm
+(\055guest \072 Guest) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 778 Tm
+(\055room \072 Room) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 764 Tm
+(\055extras \072 BookingExtras) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 750 Tm
+(\055total \072 Money) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 736 Tm
+(\055id \072 int) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 722 Tm
+(\055checkIn \072 LocalDate) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 714 m
+1394 714 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 699 Tm
+(\053build\050\051 \072 Booking) Tj
+T*
+ET
+BT
+/F3 9.925926 Tf
+11.91111 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 685 Tm
+(\053dates\050LocalDate\054 LocalDate\051 \072 BookingBuilder) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 671 Tm
+(\053guest\050Guest\051 \072 BookingBuilder) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 657 Tm
+(\053room\050Room\051 \072 BookingBuilder) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 226 288 140 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+62.7 317 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 345 Tm
+(Email) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 317 m
+350 317 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 302 Tm
+(\055address \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 288 Tm
+(\055FORMAT \072 Pattern \173static\175) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 280 m
+350 280 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 265 Tm
+(\053Email\050String\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 251 Tm
+(\053address\050\051 \072 String) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 196 288 170 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 317 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 345 Tm
+(DateRange) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 317 m
+698 317 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 302 Tm
+(\055checkIn \072 LocalDate) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 288 Tm
+(\055checkOut \072 LocalDate) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 280 m
+698 280 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 265 Tm
+(\053DateRange\050LocalDate\054 LocalDate\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 251 Tm
+(\053checkIn\050\051 \072 LocalDate) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 237 Tm
+(\053checkOut\050\051 \072 LocalDate) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 223 Tm
+(\053nights\050\051 \072 long) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 186 288 180 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 317 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 345 Tm
+(BookingExtras) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 317 m
+1046 317 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 302 Tm
+(\055extraBed \072 boolean) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 288 Tm
+(\055airportPickup \072 boolean) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 274 Tm
+(\055lateCheckout \072 boolean) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 260 Tm
+(\055requests \072 String) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 252 m
+1046 252 l
+S
+BT
+/F3 9.115646 Tf
+10.93878 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 237 Tm
+(\053BookingExtras\050boolean\054 boolean\054 boolean\054 String\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 223 Tm
+(\053extraBed\050\051 \072 boolean) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 209 Tm
+(\053airportPickup\050\051 \072 boolean) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 196 288 170 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+1106.7 317 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 345 Tm
+(Money) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 317 m
+1394 317 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 302 Tm
+(\055amount \072 BigDecimal) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 288 Tm
+(\053ZERO \072 Money \173static\175) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 280 m
+1394 280 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 265 Tm
+(\053Money\050BigDecimal\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 251 Tm
+(\053amount\050\051 \072 BigDecimal) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 237 Tm
+(\053equals\050Object\051 \072 boolean) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 223 Tm
+(\053hashCode\050\051 \072 int) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 66 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 67 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 95 Tm
+(Room) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 76 Tm
+(reference \267 abstract) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 66 288 50 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 67 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 95 Tm
+(BookingState) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 76 Tm
+(reference \267 State \267 interface) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 66 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+1106.7 67 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 95 Tm
+(PaymentReceipt) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 76 Tm
+(reference) Tj
+T*
+ET
+1 1 1 rg
+n
+365.8605 721 38.279 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 371.8605 726.4 Tm
+(email) Tj
+T*
+ET
+1 1 1 rg
+n
+361.942 339 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 367.942 344.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+722.7445 773 28.511 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 728.7445 778.4 Tm
+(0\056\056\052) Tj
+T*
+ET
+1 1 1 rg
+n
+709.942 772 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 715.942 777.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+667.931 521 62.138 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 673.931 526.4 Tm
+(stay dates) Tj
+T*
+ET
+1 1 1 rg
+n
+727.942 521 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 733.942 526.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+650.342 377 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 656.342 382.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+746.471 381 37.058 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 752.471 386.4 Tm
+(room) Tj
+T*
+ET
+1 1 1 rg
+n
+820.3445 407 28.511 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 826.3445 412.4 Tm
+(0\056\056\052) Tj
+T*
+ET
+1 1 1 rg
+n
+709.942 107 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 715.942 112.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+877.382 377 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 883.382 382.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+1066.426 521 73.149 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1072.426 526.4 Tm
+(total \057 refund) Tj
+T*
+ET
+1 1 1 rg
+n
+1057.942 107 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1063.942 112.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+992.9075 391 54.185 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 998.9075 396.4 Tm
+(payment) Tj
+T*
+ET
+1 1 1 rg
+n
+1069.826 107 30.348 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1075.826 112.4 Tm
+(0\056\0561) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(HOTELHUB\056MODEL) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(Bookings and value objects) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(A booking connects one guest\054 one room and one stay\056 The builder validates the required data\056) Tj
+T*
+ET
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 47.14 Tm
+(BookingExtras can be shared through BookingExtras\056NONE\056 The builder creates a DateRange for each booking\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(Solid arrow\072 association     Dashed open arrow\072 dependency     Hollow triangle\072 inheritance \050solid\051 or realization \050dashed\051     Diamond\072 composition \050filled\051 or aggregation \050hollow\051) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(02 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+27 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 28 0 R
+/Parent 2 0 R
+>>
+endobj
+28 0 obj
+<<
+/Length 9475
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1106 828 m
+1100 828 l
+1100 830 l
+1060 830 l
+1060 825.6 l
+1046 825.6 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1056 821.6 m
+1046 825.6 l
+1056 829.6 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+758 816 m
+750 816 l
+750 820 l
+710 820 l
+710 816 l
+698 816 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 812 m
+698 816 l
+708 820 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+350 510 m
+400 510 l
+400 696 l
+410 696 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+410 696 m
+397 703 l
+397 689 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+467.6 532 m
+467.6 540 l
+470 540 l
+470 650 l
+467.6 650 l
+467.6 656 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+467.6 656 m
+460.6 643 l
+474.6 643 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+758 510 m
+710 510 l
+710 696 l
+698 696 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+698 696 m
+711 689 l
+711 703 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+350 282 m
+360 282 l
+360 280 l
+390 280 l
+390 650 l
+750 650 l
+750 792 l
+758 792 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+758 792 m
+745 799 l
+745 785 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+698 282 m
+710 282 l
+710 280 l
+740 280 l
+740 810 l
+750 810 l
+750 806.4 l
+758 806.4 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+758 806.4 m
+745 813.4 l
+745 799.4 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1046 282 m
+1060 282 l
+1060 792 l
+1046 792 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1046 792 m
+1059 785 l
+1059 799 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+119.6 298 m
+119.6 310 l
+120 310 l
+120 410 l
+119.6 410 l
+119.6 422 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+115.6 412 m
+119.6 422 l
+123.6 412 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+467.6 298 m
+467.6 310 l
+470 310 l
+470 410 l
+467.6 410 l
+467.6 422 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+463.6 412 m
+467.6 422 l
+471.6 412 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+815.6 298 m
+815.6 310 l
+820 310 l
+820 410 l
+815.6 410 l
+815.6 422 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+811.6 412 m
+815.6 422 l
+819.6 412 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+1163.6 716 m
+1163.6 710 l
+1160 710 l
+1160 310 l
+1163.6 310 l
+1163.6 298 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1167.6 308 m
+1163.6 298 l
+1159.6 308 l
+S
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 656 288 200 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(Room) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 816 Tm
+(abstract) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(\055number \072 int) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 778 Tm
+(\055status \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 764 Tm
+(\053AVAILABLE \072 String \173static\175) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 750 Tm
+(\053OCCUPIED \072 String \173static\175) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 736 Tm
+(\053DIRTY \072 String \173static\175) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 728 m
+698 728 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 713 Tm
+(\053number\050\051 \072 int) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 699 Tm
+(\053status\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 685 Tm
+(\053calculateRoomCharge\050long\051 \072 BigDecimal) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 776 288 80 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(RoomFactory) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 816 Tm
+(Factory Method \267 abstract) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(\043create\050int\054 String\051 \072 Room) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 716 288 140 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 835 Tm
+(RoomLoader) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 816 Tm
+(Factory client) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 807 m
+1394 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 792 Tm
+(\055factories \072 Map\074String\054 RoomFactory\076) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 784 m
+1394 784 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 769 Tm
+(\053RoomLoader\050Map\074String\054 RoomFactory\076\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 755 Tm
+(\053load\050Path\054 RoomRepository\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 422 288 110 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+62.7 483 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 511 Tm
+(SingleRoom) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 483 m
+350 483 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 468 Tm
+(\053SingleRoom\050int\054 String\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 454 Tm
+(\053calculateRoomCharge\050long\051 \072 BigDecimal) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 422 288 110 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 483 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 511 Tm
+(DoubleRoom) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 483 m
+698 483 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 468 Tm
+(\053DoubleRoom\050int\054 String\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 454 Tm
+(\053calculateRoomCharge\050long\051 \072 BigDecimal) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 422 288 110 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 483 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 511 Tm
+(SuiteRoom) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 483 m
+1046 483 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 468 Tm
+(\053SuiteRoom\050int\054 String\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 454 Tm
+(\053calculateRoomCharge\050long\051 \072 BigDecimal) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 218 288 80 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+62.7 249 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 277 Tm
+(SingleRoomFactory) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 258 Tm
+(Factory Method) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 249 m
+350 249 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 234 Tm
+(\043create\050int\054 String\051 \072 Room) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 218 288 80 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 249 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 277 Tm
+(DoubleRoomFactory) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 258 Tm
+(Factory Method) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 249 m
+698 249 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 234 Tm
+(\043create\050int\054 String\051 \072 Room) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 218 288 80 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 249 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 277 Tm
+(SuiteRoomFactory) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 258 Tm
+(Factory Method) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 249 m
+1046 249 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 234 Tm
+(\043create\050int\054 String\051 \072 Room) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 248 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+1106.7 249 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 277 Tm
+(RoomRepository) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 258 Tm
+(reference \267 interface) Tj
+T*
+ET
+1 1 1 rg
+n
+1052.745 826.6 28.511 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1058.745 832 Tm
+(0\056\056\052) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(HOTELHUB\056MODEL) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(Room types and creation) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(The room loader looks up a factory using the type read from rooms\056txt\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(Solid arrow\072 association     Dashed open arrow\072 dependency     Hollow triangle\072 inheritance \050solid\051 or realization \050dashed\051     Diamond\072 composition \050filled\051 or aggregation \050hollow\051) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(03 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+29 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 30 0 R
+/Parent 2 0 R
+>>
+endobj
+30 0 obj
+<<
+/Length 8965
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+350 768 m
+360 768 l
+360 770 l
+400 770 l
+400 496 l
+410 496 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+410 496 m
+397 503 l
+397 489 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+467.6 666 m
+467.6 660 l
+470 660 l
+470 550 l
+467.6 550 l
+467.6 542 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+467.6 542 m
+474.6 555 l
+460.6 555 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+758 768 m
+750 768 l
+750 770 l
+710 770 l
+710 496 l
+698 496 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+698 496 m
+711 489 l
+711 503 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+1106 776 m
+1100 776 l
+1100 780 l
+1060 780 l
+1060 550 l
+640.4 550 l
+640.4 542 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+640.4 542 m
+647.4 555 l
+633.4 555 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+467.6 188 m
+467.6 200 l
+470 200 l
+470 300 l
+467.6 300 l
+467.6 312 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+467.6 312 m
+460.6 299 l
+474.6 299 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+758 168 m
+750 168 l
+750 170 l
+710 170 l
+710 358 l
+698 358 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+698 358 m
+711 351 l
+711 365 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+758 502 m
+750 502 l
+750 500 l
+710 500 l
+710 454.6 l
+698 454.6 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 450.6 m
+698 454.6 l
+708 458.6 l
+S
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 746 288 110 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+62.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 835 Tm
+(PendingState) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 816 Tm
+(State) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 807 m
+350 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 792 Tm
+(\053name\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 778 Tm
+(\053pay\050\051 \072 BookingState) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 764 Tm
+(\053cancel\050\051 \072 BookingState) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 666 288 190 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(ConfirmedState) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 816 Tm
+(State) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(\053name\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 778 Tm
+(\053countsRevenue\050\051 \072 boolean) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 764 Tm
+(\053refundable\050\051 \072 boolean) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 750 Tm
+(\053cancel\050\051 \072 BookingState) Tj
+T*
+ET
+BT
+/F3 10.3876 Tf
+12.46512 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 736 Tm
+(\053checkIn\050Booking\054 LocalDate\051 \072 BookingState) Tj
+T*
+ET
+BT
+/F3 10.15152 Tf
+12.18182 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 722 Tm
+(\053noShow\050DateRange\054 LocalDate\051 \072 BookingState) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 746 288 110 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(CheckedInState) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 816 Tm
+(State) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(\053name\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 778 Tm
+(\053countsRevenue\050\051 \072 boolean) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 764 Tm
+(\053checkOut\050\051 \072 BookingState) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 756 288 100 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 835 Tm
+(CheckedOutState) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 816 Tm
+(State) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 807 m
+1394 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 792 Tm
+(\053name\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 778 Tm
+(\053countsRevenue\050\051 \072 boolean) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 312 288 230 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 493 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 521 Tm
+(BookingState) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 502 Tm
+(State \267 interface) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 493 m
+698 493 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 478 Tm
+(\053pay\050\051 \072 BookingState) Tj
+T*
+ET
+BT
+/F3 10.3876 Tf
+12.46512 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 464 Tm
+(\053checkIn\050Booking\054 LocalDate\051 \072 BookingState) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 450 Tm
+(\053checkOut\050\051 \072 BookingState) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 436 Tm
+(\053cancel\050\051 \072 BookingState) Tj
+T*
+ET
+BT
+/F3 10.15152 Tf
+12.18182 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 422 Tm
+(\053noShow\050DateRange\054 LocalDate\051 \072 BookingState) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 408 Tm
+(\053name\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 394 Tm
+(\053blocksDates\050\051 \072 boolean) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 380 Tm
+(\053countsRevenue\050\051 \072 boolean) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 366 Tm
+(\053refundable\050\051 \072 boolean) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 492 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 493 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 521 Tm
+(Booking) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 502 Tm
+(reference) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 88 288 100 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 139 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 167 Tm
+(CancelledState) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 148 Tm
+(State) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 139 m
+698 139 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 124 Tm
+(\053name\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 110 Tm
+(\053blocksDates\050\051 \072 boolean) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 88 288 100 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 139 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 167 Tm
+(NoShowState) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 148 Tm
+(State) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 139 m
+1046 139 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 124 Tm
+(\053name\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 110 Tm
+(\053blocksDates\050\051 \072 boolean) Tj
+T*
+ET
+1 1 1 rg
+n
+709.942 455.6 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 715.942 461 Tm
+(1) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(HOTELHUB\056MODEL) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(Booking states) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(Booking delegates lifecycle rules to its current BookingState\056) Tj
+T*
+ET
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 47.14 Tm
+(The default state operations reject invalid actions\056 A concrete state implements the actions it permits\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(Solid arrow\072 association     Dashed open arrow\072 dependency     Hollow triangle\072 inheritance \050solid\051 or realization \050dashed\051     Diamond\072 composition \050filled\051 or aggregation \050hollow\051) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(04 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+31 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 32 0 R
+/Parent 2 0 R
+>>
+endobj
+32 0 obj
+<<
+/Length 7971
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+467.6 602 m
+467.6 610 l
+470 610 l
+470 720 l
+467.6 720 l
+467.6 726 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+467.6 726 m
+460.6 713 l
+474.6 713 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+815.6 602 m
+815.6 610 l
+820 610 l
+820 740 l
+815.6 740 l
+815.6 746 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+815.6 746 m
+808.6 733 l
+822.6 733 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+467.6 452 m
+467.6 440 l
+470 440 l
+470 340 l
+467.6 340 l
+467.6 328 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+467.6 452 m
+462.6 444 l
+467.6 436 l
+472.6 444 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+815.6 462 m
+815.6 450 l
+820 450 l
+820 340 l
+815.6 340 l
+815.6 328 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+815.6 462 m
+810.6 454 l
+815.6 446 l
+820.6 454 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1163.6 602 m
+1163.6 610 l
+1160 610 l
+1160 770 l
+1163.6 770 l
+1163.6 776 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1163.6 776 m
+1156.6 763 l
+1170.6 763 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1106 312 m
+1100 312 l
+1100 792 l
+1106 792 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1106 792 m
+1093 799 l
+1093 785 l
+h
+B*
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 726 288 130 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(BookingRepository) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 816 Tm
+(interface) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(\053add\050Booking\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 778 Tm
+(\053get\050int\051 \072 Booking) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 764 Tm
+(\053remove\050int\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 750 Tm
+(\053all\050\051 \072 List\074Booking\076) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 746 288 110 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(RoomRepository) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 816 Tm
+(interface) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(\053add\050Room\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 778 Tm
+(\053get\050int\051 \072 Room) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 764 Tm
+(\053all\050\051 \072 List\074Room\076) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 776 288 80 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+1106.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 835 Tm
+(DomainException) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 807 m
+1394 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 792 Tm
+(\053DomainException\050String\051) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 452 288 150 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 553 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 581 Tm
+(InMemoryBookingRepository) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 553 m
+698 553 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 538 Tm
+(\055bookings \072 Map\074Integer\054 Booking\076) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 530 m
+698 530 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 515 Tm
+(\053add\050Booking\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 501 Tm
+(\053get\050int\051 \072 Booking) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 487 Tm
+(\053remove\050int\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 473 Tm
+(\053all\050\051 \072 List\074Booking\076) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 462 288 140 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 553 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 581 Tm
+(InMemoryRoomRepository) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 553 m
+1046 553 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 538 Tm
+(\055rooms \072 Map\074Integer\054 Room\076) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 530 m
+1046 530 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 515 Tm
+(\053add\050Room\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 501 Tm
+(\053get\050int\051 \072 Room) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 487 Tm
+(\053all\050\051 \072 List\074Room\076) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 522 288 80 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+1106.7 553 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 581 Tm
+(RoomNotAvailableException) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 553 m
+1394 553 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 538 Tm
+(\053RoomNotAvailableException\050String\051) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 278 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 279 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 307 Tm
+(Booking) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 288 Tm
+(reference) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 278 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 279 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 307 Tm
+(Room) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 288 Tm
+(reference \267 abstract) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 248 288 80 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+1106.7 279 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 307 Tm
+(InvalidStateTransitionException) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 279 m
+1394 279 l
+S
+BT
+/F3 11.16667 Tf
+13.4 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 264 Tm
+(\053InvalidStateTransitionException\050String\051) Tj
+T*
+ET
+1 1 1 rg
+n
+472.3445 339 28.511 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 478.3445 344.4 Tm
+(0\056\056\052) Tj
+T*
+ET
+1 1 1 rg
+n
+820.3445 339 28.511 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 826.3445 344.4 Tm
+(0\056\056\052) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(HOTELHUB\056MODEL) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(Persistence and domain errors) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(Services use repository interfaces\056 In\055memory implementations retain bookings and rooms\056) Tj
+T*
+ET
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 47.14 Tm
+(Each repository interface and its in\055memory implementation are defined in their own source files\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(Solid arrow\072 association     Dashed open arrow\072 dependency     Hollow triangle\072 inheritance \050solid\051 or realization \050dashed\051     Diamond\072 composition \050filled\051 or aggregation \050hollow\051) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(05 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+33 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 34 0 R
+/Parent 2 0 R
+>>
+endobj
+34 0 obj
+<<
+/Length 10368
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+350 840 m
+410 840 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+410 840 m
+397 847 l
+397 833 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+62 792 m
+50 792 l
+50 288 l
+62 288 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+52 292 m
+62 288 l
+52 284 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+758 816 m
+750 816 l
+750 820 l
+710 820 l
+710 816 l
+698 816 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 812 m
+698 816 l
+708 820 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1046 816 m
+1060 816 l
+1060 820 l
+1100 820 l
+1100 814.2 l
+1106 814.2 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1096 818.2 m
+1106 814.2 l
+1096 810.2 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+1163.6 532 m
+1163.6 540 l
+1160 540 l
+1160 740 l
+1163.6 740 l
+1163.6 746 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1163.6 746 m
+1156.6 733 l
+1170.6 733 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+1106 276 m
+1100 276 l
+1100 768 l
+1106 768 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1106 768 m
+1093 775 l
+1093 761 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+350 510 m
+400 510 l
+400 792 l
+410 792 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+410 792 m
+397 799 l
+397 785 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+350 490.2 m
+360 490.2 l
+360 490 l
+390 490 l
+390 810 l
+400 810 l
+400 806.4 l
+410 806.4 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+400 810.4 m
+410 806.4 l
+400 802.4 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+467.6 532 m
+467.6 540 l
+470 540 l
+470 770 l
+467.6 770 l
+467.6 776 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+467.6 776 m
+460.6 763 l
+474.6 763 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+519.44 532 m
+519.44 540 l
+520 540 l
+520 770 l
+519.44 770 l
+519.44 776 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+515.44 766 m
+519.44 776 l
+523.44 766 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+758 510 m
+710 510 l
+710 792 l
+698 792 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+698 792 m
+711 785 l
+711 799 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+758 490.2 m
+750 490.2 l
+750 490 l
+720 490 l
+720 810 l
+710 810 l
+710 806.4 l
+698 806.4 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 802.4 m
+698 806.4 l
+708 810.4 l
+S
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 776 288 80 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+62.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 835 Tm
+(RoomCharge) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 816 Tm
+(Concrete component) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 807 m
+350 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 792 Tm
+(\053subtotal\050Room\054 long\051 \072 BigDecimal) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 776 288 80 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(PriceCalculator) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 816 Tm
+(Component \267 interface) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(\053subtotal\050Room\054 long\051 \072 BigDecimal) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 656 288 200 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(PricingService) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(\055VAT \072 BigDecimal \173static\175) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 778 Tm
+(\055baseCalculator \072 PriceCalculator) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 764 Tm
+(\055activePolicy \072 PricingPolicy) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 756 m
+1046 756 l
+S
+BT
+/F3 9.503546 Tf
+11.40426 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 741 Tm
+(\053PricingService\050PriceCalculator\054 PricingPolicy\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 727 Tm
+(\053use\050PricingPolicy\051 \072 void) Tj
+T*
+ET
+BT
+/F3 8.427673 Tf
+10.11321 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 713 Tm
+(\053quote\050Room\054 DateRange\054 Guest\054 BookingExtras\051 \072 Money) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 746 288 110 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 835 Tm
+(PricingPolicy) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 816 Tm
+(Strategy \267 interface) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 807 m
+1394 807 l
+S
+BT
+/F3 8.75817 Tf
+10.5098 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 792 Tm
+(\053adjust\050BigDecimal\054 String\054 DateRange\051 \072 BigDecimal) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 422 288 110 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+62.7 483 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 511 Tm
+(ExtraBedDecorator) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 492 Tm
+(Decorator) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 483 m
+350 483 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 468 Tm
+(\055inner \072 PriceCalculator) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 460 m
+350 460 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 445 Tm
+(\053ExtraBedDecorator\050PriceCalculator\051) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 422 288 110 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 483 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 511 Tm
+(AirportPickupDecorator) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 492 Tm
+(Decorator) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 483 m
+698 483 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 468 Tm
+(\055inner \072 PriceCalculator) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 460 m
+698 460 l
+S
+BT
+/F3 11.16667 Tf
+13.4 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 445 Tm
+(\053AirportPickupDecorator\050PriceCalculator\051) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 422 288 110 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 483 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 511 Tm
+(LateCheckoutDecorator) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 492 Tm
+(Decorator) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 483 m
+1046 483 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 468 Tm
+(\055inner \072 PriceCalculator) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 460 m
+1046 460 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 445 Tm
+(\053LateCheckoutDecorator\050PriceCalculator\051) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 422 288 110 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 483 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 511 Tm
+(StandardPricingPolicy) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 492 Tm
+(Strategy) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 483 m
+1394 483 l
+S
+BT
+/F3 9.710145 Tf
+11.65217 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 468 Tm
+(\055membershipDiscounts \072 Map\074String\054 BigDecimal\076) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 460 m
+1394 460 l
+S
+BT
+/F3 8.75817 Tf
+10.5098 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 445 Tm
+(\053adjust\050BigDecimal\054 String\054 DateRange\051 \072 BigDecimal) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 248 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+62.7 249 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 277 Tm
+(Room) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 258 Tm
+(reference \267 abstract) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 188 288 110 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 249 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 277 Tm
+(RamadanPricingPolicy) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 258 Tm
+(Strategy) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 249 m
+1394 249 l
+S
+BT
+/F3 8.75817 Tf
+10.5098 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 234 Tm
+(\053adjust\050BigDecimal\054 String\054 DateRange\051 \072 BigDecimal) Tj
+T*
+ET
+1 1 1 rg
+n
+709.942 817 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 715.942 822.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+1075.942 815.2 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1081.942 820.6 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+379.942 807.4 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 385.942 812.8 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+529.382 747 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 535.382 752.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+709.942 807.4 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 715.942 812.8 Tm
+(1) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(HOTELHUB\056PRICING) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(Price calculation and policy) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(Decorators add charges to the room subtotal\056 A pricing strategy adjusts the subtotal before VAT\056) Tj
+T*
+ET
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 47.14 Tm
+(Each extra implements PriceCalculator and wraps another instance of that same interface\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(Solid arrow\072 association     Dashed open arrow\072 dependency     Hollow triangle\072 inheritance \050solid\051 or realization \050dashed\051     Diamond\072 composition \050filled\051 or aggregation \050hollow\051) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(06 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+35 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 36 0 R
+/Parent 2 0 R
+>>
+endobj
+36 0 obj
+<<
+/Length 9404
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+410 840 m
+350 840 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+350 840 m
+363 833 l
+363 847 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+758 792 m
+750 792 l
+750 790 l
+710 790 l
+710 770 l
+360 770 l
+360 792 l
+350 792 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+350 792 m
+363 785 l
+363 799 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+350 632 m
+360 632 l
+360 630 l
+410 630 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+400 634 m
+410 630 l
+400 626 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1046 636 m
+1060 636 l
+1060 640 l
+1100 640 l
+1100 642 l
+1106 642 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1106 642 m
+1093 649 l
+1093 635 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+467.6 418 m
+467.6 430 l
+470 430 l
+470 530 l
+467.6 530 l
+467.6 542 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+467.6 542 m
+460.6 529 l
+474.6 529 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+815.6 418 m
+815.6 430 l
+820 430 l
+820 560 l
+710 560 l
+710 564 l
+698 564 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+698 564 m
+711 557 l
+711 571 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+410 382 m
+400 382 l
+400 380 l
+360 380 l
+360 378 l
+350 378 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+360 374 m
+350 378 l
+360 382 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1046 382 m
+1060 382 l
+1060 380 l
+1100 380 l
+1100 378 l
+1106 378 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1096 382 m
+1106 378 l
+1096 374 l
+S
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 776 288 80 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+62.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 835 Tm
+(RefundPolicy) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 816 Tm
+(Strategy \267 interface) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 807 m
+350 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 792 Tm
+(\053calculate\050Booking\054 LocalDate\051 \072 Money) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 776 288 80 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(StandardRefundPolicy) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 816 Tm
+(Strategy) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(\053calculate\050Booking\054 LocalDate\051 \072 Money) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 776 288 80 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(GoldRefundPolicy) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 816 Tm
+(Strategy) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(\053calculate\050Booking\054 LocalDate\051 \072 Money) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 552 288 100 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+62.7 603 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 631 Tm
+(PaymentReceipt) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 603 m
+350 603 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 588 Tm
+(\055gateway \072 PaymentGateway) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 542 288 110 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 603 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 631 Tm
+(PaymentGateway) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 612 Tm
+(Adapter target \267 interface) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 603 m
+698 603 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 588 Tm
+(\053name\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 574 Tm
+(\053charge\050Money\054 String\051 \072 PaymentReceipt) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 560 Tm
+(\053refund\050PaymentReceipt\054 Money\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 572 288 80 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 603 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 631 Tm
+(PaymentDeclinedException) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 603 m
+1046 603 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 588 Tm
+(\053PaymentDeclinedException\050String\051) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 602 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+1106.7 603 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 631 Tm
+(DomainException) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 612 Tm
+(reference) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 368 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+62.7 369 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 397 Tm
+(PayFastClient) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 378 Tm
+(reference) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 238 288 180 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 369 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 397 Tm
+(PayFastAdapter) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 378 Tm
+(Adapter) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 369 m
+698 369 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 354 Tm
+(\055client \072 PayFastClient) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 340 Tm
+(\055merchantKey \072 String) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 332 m
+698 332 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 317 Tm
+(\053PayFastAdapter\050PayFastClient\054 String\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 303 Tm
+(\053name\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 289 Tm
+(\053charge\050Money\054 String\051 \072 PaymentReceipt) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 275 Tm
+(\053refund\050PaymentReceipt\054 Money\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 238 288 180 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 369 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 397 Tm
+(GlobalPayAdapter) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 378 Tm
+(Adapter) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 369 m
+1046 369 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 354 Tm
+(\055gateway \072 GlobalPayGateway) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 340 Tm
+(\055token \072 String) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 332 m
+1046 332 l
+S
+BT
+/F3 10.3876 Tf
+12.46512 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 317 Tm
+(\053GlobalPayAdapter\050GlobalPayGateway\054 String\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 303 Tm
+(\053name\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 289 Tm
+(\053charge\050Money\054 String\051 \072 PaymentReceipt) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 275 Tm
+(\053refund\050PaymentReceipt\054 Money\051 \072 void) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 368 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+1106.7 369 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 397 Tm
+(GlobalPayGateway) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 378 Tm
+(reference) Tj
+T*
+ET
+1 1 1 rg
+n
+379.942 631 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 385.942 636.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+361.942 379 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 367.942 384.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+1075.942 379 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1081.942 384.4 Tm
+(1) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(HOTELHUB\056PRICING \057 HOTELHUB\056PAYMENT) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(Refund strategies and payment adapters) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(A payment receipt preserves the gateway used for the original charge\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(Solid arrow\072 association     Dashed open arrow\072 dependency     Hollow triangle\072 inheritance \050solid\051 or realization \050dashed\051     Diamond\072 composition \050filled\051 or aggregation \050hollow\051) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(07 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+37 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 38 0 R
+/Parent 2 0 R
+>>
+endobj
+38 0 obj
+<<
+/Length 3637
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+467.6 706 m
+467.6 700 l
+470 700 l
+470 590 l
+467.6 590 l
+467.6 582 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+471.6 592 m
+467.6 582 l
+463.6 592 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+698 566 m
+710 566 l
+710 570 l
+750 570 l
+750 572 l
+758 572 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+758 572 m
+745 579 l
+745 565 l
+h
+B*
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 706 288 150 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(GlobalPayGateway) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(\055LIMIT \072 BigDecimal \173static\175) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 784 m
+698 784 l
+S
+BT
+/F3 8.589744 Tf
+10.30769 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 769 Tm
+(\053charge\050String\054 BigDecimal\054 String\054 String\051 \072 String) Tj
+T*
+ET
+BT
+/F3 10.63492 Tf
+12.7619 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 755 Tm
+(\053refund\050String\054 String\054 BigDecimal\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 756 288 100 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(PayFastClient) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(\053makeTxn\050String\054 long\054 String\051 \072 int) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 778 Tm
+(\053reverseTxn\050String\054 long\051 \072 int) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 502 288 80 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 533 286.6 48.3 re
+f*
+BT
+/F2 14.03546 Tf
+16.84255 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 561 Tm
+(GlobalPayGateway\056GlobalPayException) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 533 m
+698 533 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 518 Tm
+(\053GlobalPayException\050String\051) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 532 288 50 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 533 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 561 Tm
+(java\056lang\056Exception) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 542 Tm
+(JDK reference) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(COM\056THIRDPARTY) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(Third\055party payment SDK) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(The adapters call the supplied SDK classes through their existing Java APIs\056) Tj
+T*
+ET
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 47.14 Tm
+(PayFastClient returns status codes\056 GlobalPayGateway uses a checked exception\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(Solid arrow\072 association     Dashed open arrow\072 dependency     Hollow triangle\072 inheritance \050solid\051 or realization \050dashed\051     Diamond\072 composition \050filled\051 or aggregation \050hollow\051) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(08 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+39 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 40 0 R
+/Parent 2 0 R
+>>
+endobj
+40 0 obj
+<<
+/Length 13954
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+410 808 m
+400 808 l
+400 810 l
+360 810 l
+360 825 l
+350 825 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+360 821 m
+350 825 l
+360 829 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+410 664 m
+400 664 l
+400 660 l
+360 660 l
+360 566 l
+350 566 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+360 562 m
+350 566 l
+360 570 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+698 707.2 m
+710 707.2 l
+710 710 l
+1100 710 l
+1100 825 l
+1106 825 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1096 829 m
+1106 825 l
+1096 821 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+698 808 m
+710 808 l
+710 810 l
+750 810 l
+750 806.6 l
+758 806.6 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+748 810.6 m
+758 806.6 l
+748 802.6 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+467.6 616 m
+467.6 610 l
+470 610 l
+470 590 l
+467.6 590 l
+467.6 576 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+471.6 586 m
+467.6 576 l
+463.6 586 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+698 664 m
+710 664 l
+710 660 l
+820 660 l
+820 590 l
+815.6 590 l
+815.6 576 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+819.6 586 m
+815.6 576 l
+811.6 586 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+640.4 616 m
+640.4 610 l
+640 610 l
+640 590 l
+750 590 l
+750 316 l
+758 316 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+748 320 m
+758 316 l
+748 312 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+588.56 616 m
+588.56 610 l
+590 610 l
+590 600 l
+1100 600 l
+1100 316 l
+1106 316 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1096 320 m
+1106 316 l
+1096 312 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+698 736 m
+710 736 l
+710 740 l
+740 740 l
+740 110 l
+750 110 l
+750 106 l
+758 106 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+748 110 m
+758 106 l
+748 102 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1046 534 m
+1060 534 l
+1060 530 l
+1090 530 l
+1090 540 l
+1100 540 l
+1100 545 l
+1106 545 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1096 549 m
+1106 545 l
+1096 541 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+62 292 m
+50 292 l
+50 825 l
+62 825 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+52 829 m
+62 825 l
+52 821 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+119.6 326 m
+119.6 340 l
+120 340 l
+120 520 l
+119.6 520 l
+119.6 526 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+115.6 516 m
+119.6 526 l
+123.6 516 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+350 292 m
+360 292 l
+360 290 l
+400 290 l
+400 292 l
+410 292 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+400 296 m
+410 292 l
+400 288 l
+S
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 806 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+62.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 835 Tm
+(RoomRepository) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 816 Tm
+(reference \267 interface) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 616 288 240 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(BookingService) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(\055rooms \072 RoomRepository) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 778 Tm
+(\055bookings \072 BookingRepository) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 764 Tm
+(\055pricing \072 PricingService) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 750 Tm
+(\055payments \072 PaymentService) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 736 Tm
+(\055refunds \072 Map\074String\054 RefundPolicy\076) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 722 Tm
+(\055events \072 BookingEvents) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 714 m
+698 714 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 699 Tm
+(\053create\050BookingRequest\051 \072 Booking) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 685 Tm
+(\053pay\050int\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 671 Tm
+(\053checkIn\050int\051 \072 BookingChange) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 657 Tm
+(\053checkOut\050int\051 \072 BookingChange) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 643 Tm
+(\053cancel\050int\051 \072 BookingChange) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 726 288 130 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(BookingRequest) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(\055guest \072 Guest) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 778 Tm
+(\055roomNumber \072 int) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 770 m
+1046 770 l
+S
+BT
+/F3 8.427673 Tf
+10.11321 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 755 Tm
+(\053BookingRequest\050Guest\054 int\054 DateRange\054 BookingExtras\051) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 806 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+1106.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 835 Tm
+(PricingService) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 816 Tm
+(reference) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 526 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+62.7 527 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 555 Tm
+(BookingRepository) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 536 Tm
+(reference \267 interface) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 466 288 110 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 527 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 555 Tm
+(BookingChange) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 527 m
+698 527 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 512 Tm
+(\055booking \072 Booking) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 498 Tm
+(\055before \072 BookingState) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 366 288 210 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 527 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 555 Tm
+(PaymentService) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 527 m
+1046 527 l
+S
+BT
+/F3 11.16667 Tf
+13.4 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 512 Tm
+(\055providers \072 Map\074String\054 PaymentGateway\076) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 498 Tm
+(\055active \072 PaymentGateway) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 490 m
+1046 490 l
+S
+BT
+/F3 8.589744 Tf
+10.30769 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 475 Tm
+(\053PaymentService\050Map\074String\054 PaymentGateway\076\054 String\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 461 Tm
+(\053use\050String\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 447 Tm
+(\053activeName\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 433 Tm
+(\053charge\050Booking\051 \072 PaymentReceipt) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 419 Tm
+(\053refund\050PaymentReceipt\054 Money\051 \072 void) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 526 288 50 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 527 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 555 Tm
+(PaymentGateway) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 536 Tm
+(reference \267 Adapter target \267 interface) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 156 288 170 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+62.7 277 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 305 Tm
+(ReportService) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 277 m
+350 277 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 262 Tm
+(\055bookings \072 BookingRepository) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 248 Tm
+(\055rooms \072 RoomRepository) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 240 m
+350 240 l
+S
+BT
+/F3 9.115646 Tf
+10.93878 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 225 Tm
+(\053ReportService\050BookingRepository\054 RoomRepository\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 211 Tm
+(\053monthly\050YearMonth\051 \072 MonthlyReport) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 197 Tm
+(\053export\050MonthlyReport\054 Path\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 156 288 170 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 277 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 305 Tm
+(MonthlyReport) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 277 m
+698 277 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 262 Tm
+(\055month \072 YearMonth) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 248 Tm
+(\055bookedNights \072 long) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 234 Tm
+(\055capacity \072 long) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 220 Tm
+(\055occupancyPercent \072 BigDecimal) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 212 m
+698 212 l
+S
+BT
+/F3 7.97619 Tf
+9.571429 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 197 Tm
+(\053MonthlyReport\050YearMonth\054 long\054 long\054 BigDecimal\054 Money\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 183 Tm
+(\053month\050\051 \072 YearMonth) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 276 288 50 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 277 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 305 Tm
+(BookingEvents) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 286 Tm
+(reference \267 Observer publisher) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 276 288 50 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 277 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 305 Tm
+(Housekeeping) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 286 Tm
+(reference \267 Observer) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 66 288 50 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 67 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 95 Tm
+(RefundPolicy) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 76 Tm
+(reference \267 Strategy \267 interface) Tj
+T*
+ET
+1 1 1 rg
+n
+361.942 826 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 367.942 831.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+361.942 567 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 367.942 572.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+1075.942 826 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1081.942 831.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+735.1575 661 59.685 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 741.1575 666.4 Tm
+(payments) Tj
+T*
+ET
+1 1 1 rg
+n
+825.542 587 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 831.542 592.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+672.797 591 44.406 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 678.797 596.4 Tm
+(events) Tj
+T*
+ET
+1 1 1 rg
+n
+727.942 317 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 733.942 322.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+1075.942 317 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1081.942 322.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+722.7445 107 28.511 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 728.7445 112.4 Tm
+(0\056\056\052) Tj
+T*
+ET
+1 1 1 rg
+n
+1075.942 546 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1081.942 551.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+31.942 826 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 37.942 831.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+129.542 497 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 135.542 502.4 Tm
+(1) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(HOTELHUB\056SERVICE) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(Booking\054 payments and reporting) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(The booking service coordinates room availability\054 pricing\054 payments\054 events and lifecycle actions\056) Tj
+T*
+ET
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 47.14 Tm
+(BookingService receives a Clock in its constructor\056 PaymentService also keeps the available gateways in a map\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(Solid arrow\072 association     Dashed open arrow\072 dependency     Hollow triangle\072 inheritance \050solid\051 or realization \050dashed\051     Diamond\072 composition \050filled\051 or aggregation \050hollow\051) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(09 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+41 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 42 0 R
+/Parent 2 0 R
+>>
+endobj
+42 0 obj
+<<
+/Length 9287
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+758 832 m
+750 832 l
+750 830 l
+710 830 l
+710 828 l
+698 828 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 824 m
+698 828 l
+708 832 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1046 832 m
+1060 832 l
+1060 830 l
+1100 830 l
+1100 825.6 l
+1106 825.6 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1046 832 m
+1054 827 l
+1062 832 l
+1054 837 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+350 532 m
+360 532 l
+360 530 l
+400 530 l
+400 710 l
+1100 710 l
+1100 792 l
+1106 792 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1106 792 m
+1093 799 l
+1093 785 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+698 532 m
+710 532 l
+710 530 l
+750 530 l
+750 730 l
+1160 730 l
+1160 770 l
+1163.6 770 l
+1163.6 776 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1163.6 776 m
+1156.6 763 l
+1170.6 763 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+1046 534 m
+1060 534 l
+1060 530 l
+1090 530 l
+1090 810 l
+1100 810 l
+1100 806.4 l
+1106 806.4 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1106 806.4 m
+1093 813.4 l
+1093 799.4 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+1215.44 562 m
+1215.44 570 l
+1220 570 l
+1220 770 l
+1215.44 770 l
+1215.44 776 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1215.44 776 m
+1208.44 763 l
+1222.44 763 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1163.6 392 m
+1164 310 l
+988 310 l
+988.4 268 l
+S
+[ ] 0 d
+0.32549 0.435294 0.52549 rg
+n
+1163.6 392 m
+1158.639 383.9757 l
+1163.678 376.0002 l
+1168.639 384.0245 l
+h
+B*
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 716 288 140 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(BookingEvent) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(\055kind \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 778 Tm
+(\055booking \072 Booking) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 764 Tm
+(\055state \072 String) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 756 m
+698 756 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 741 Tm
+(\053BookingEvent\050String\054 Booking\054 String\051) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 736 288 120 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(BookingEvents) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 816 Tm
+(Observer publisher) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(\055listeners \072 List\074BookingListener\076) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 778 Tm
+(\053CHECKED\137OUT \072 String \173static\175) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 776 288 80 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 835 Tm
+(BookingListener) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 816 Tm
+(Observer \267 interface) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 807 m
+1394 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 792 Tm
+(\053onBookingEvent\050BookingEvent\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 412 288 150 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+62.7 513 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 541 Tm
+(EmailListener) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 522 Tm
+(Observer) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 513 m
+350 513 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 498 Tm
+(\055output \072 PrintStream) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 484 Tm
+(\055sent \072 int) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 476 m
+350 476 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 461 Tm
+(\053EmailListener\050PrintStream\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 447 Tm
+(\053sent\050\051 \072 int) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 433 Tm
+(\053onBookingEvent\050BookingEvent\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 412 288 150 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 513 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 541 Tm
+(SmsListener) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 522 Tm
+(Observer) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 513 m
+698 513 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 498 Tm
+(\055output \072 PrintStream) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 484 Tm
+(\055sent \072 int) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 476 m
+698 476 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 461 Tm
+(\053SmsListener\050PrintStream\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 447 Tm
+(\053sent\050\051 \072 int) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 433 Tm
+(\053onBookingEvent\050BookingEvent\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 422 288 140 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 513 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 541 Tm
+(AuditLog) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 522 Tm
+(Observer) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 513 m
+1046 513 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 498 Tm
+(\055entries \072 List\074String\076) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 490 m
+1046 490 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 475 Tm
+(\053onBookingEvent\050BookingEvent\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 461 Tm
+(\053addEntry\050String\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 447 Tm
+(\053entries\050\051 \072 List\074String\076) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 392 288 170 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 513 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 541 Tm
+(Housekeeping) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 522 Tm
+(Observer) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 513 m
+1394 513 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 498 Tm
+(\055tasks \072 Map\074Integer\054 CleaningTask\076) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 490 m
+1394 490 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 475 Tm
+(\053onBookingEvent\050BookingEvent\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 461 Tm
+(\053all\050\051 \072 List\074CleaningTask\076) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 447 Tm
+(\053clean\050int\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 433 Tm
+(\053removeUnfinished\050int\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 158 288 110 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 219 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 247 Tm
+(CleaningTask) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 219 m
+1046 219 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 204 Tm
+(\055bookingId \072 int) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 190 Tm
+(\055room \072 Room) Tj
+T*
+ET
+1 1 1 rg
+n
+1070.745 826.6 28.511 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1076.745 832 Tm
+(0\056\056\052) Tj
+T*
+ET
+1 1 1 rg
+n
+993 274 28.511 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 999 279.4 Tm
+(0\056\056\052) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(HOTELHUB\056SERVICE) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(Booking observers and housekeeping) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(BookingEvents notifies all listeners\056 Housekeeping creates a task after checkout\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(Solid arrow\072 association     Dashed open arrow\072 dependency     Hollow triangle\072 inheritance \050solid\051 or realization \050dashed\051     Diamond\072 composition \050filled\051 or aggregation \050hollow\051) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(10 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+43 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 44 0 R
+/Parent 2 0 R
+>>
+endobj
+44 0 obj
+<<
+/Length 11183
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+410 820 m
+360 820 l
+360 825 l
+350 825 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+360 821 m
+350 825 l
+360 829 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+698 787.6 m
+710 787.6 l
+710 790 l
+750 790 l
+750 787.8 l
+758 787.8 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+698 787.6 m
+706 782.6 l
+714 787.6 l
+706 792.6 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+1106 810 m
+1060 810 l
+1060 814.2 l
+1046 814.2 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1046 814.2 m
+1059 807.2 l
+1059 821.2 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+815.6 502 m
+815.6 510 l
+820 510 l
+820 740 l
+815.6 740 l
+815.6 746 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+815.6 746 m
+808.6 733 l
+822.6 733 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+758 474 m
+750 474 l
+750 470 l
+710 470 l
+710 471 l
+698 471 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 467 m
+698 471 l
+708 475 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1106 672 m
+1100 672 l
+1100 670 l
+710 670 l
+710 492 l
+698 492 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 488 m
+698 492 l
+708 496 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+350 212 m
+360 212 l
+360 210 l
+400 210 l
+400 390 l
+758 390 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+758 390 m
+745 397 l
+745 383 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+698 212 m
+710 212 l
+710 210 l
+750 210 l
+750 415.2 l
+758 415.2 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+758 415.2 m
+745 422.2 l
+745 408.2 l
+h
+B*
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+815.6 238 m
+815.6 250 l
+820 250 l
+820 350 l
+815.6 350 l
+815.6 362 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+815.6 362 m
+808.6 349 l
+822.6 349 l
+h
+B*
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 806 288 50 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+62.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 835 Tm
+(AuditLog) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 816 Tm
+(reference \267 Observer) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 676 288 180 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(CommandHistory) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 816 Tm
+(Command invoker) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(\055executed \072 Deque\074Command\076) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 778 Tm
+(\055undone \072 Deque\074Command\076) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 764 Tm
+(\055audit \072 AuditLog) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 756 m
+698 756 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 741 Tm
+(\053CommandHistory\050AuditLog\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 727 Tm
+(\053execute\050Command\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 713 Tm
+(\053undo\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 699 Tm
+(\053redo\050\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 746 288 110 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(Command) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 816 Tm
+(Command \267 interface) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(\053execute\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 778 Tm
+(\053undo\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 764 Tm
+(\053description\050\051 \072 String) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 626 288 230 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 835 Tm
+(CreateBookingCommand) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 816 Tm
+(Command) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 807 m
+1394 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 792 Tm
+(\055service \072 BookingService) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 778 Tm
+(\055request \072 BookingRequest) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 764 Tm
+(\055booking \072 Booking) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 750 Tm
+(\055createdState \072 BookingState) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+1106 742 m
+1394 742 l
+S
+BT
+/F3 8.427673 Tf
+10.11321 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 727 Tm
+(\053CreateBookingCommand\050BookingService\054 BookingRequest\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 713 Tm
+(\053execute\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 699 Tm
+(\053undo\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 685 Tm
+(\053description\050\051 \072 String) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1116 671 Tm
+(\053booking\050\051 \072 Booking) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 452 288 50 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 453 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 481 Tm
+(BookingService) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 462 Tm
+(reference) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 362 288 140 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 453 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 481 Tm
+(BookingCommand) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 462 Tm
+(Command \267 abstract) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 453 m
+1046 453 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 438 Tm
+(\043service \072 BookingService) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 424 Tm
+(\043id \072 int) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 410 Tm
+(\043change \072 BookingChange) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 402 m
+1046 402 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 387 Tm
+(\043BookingCommand\050BookingService\054 int\051) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 108 288 130 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+62.7 189 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 217 Tm
+(CheckInCommand) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 198 Tm
+(Command) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 189 m
+350 189 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 174 Tm
+(\053CheckInCommand\050BookingService\054 int\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 160 Tm
+(\053execute\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 146 Tm
+(\053undo\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 132 Tm
+(\053description\050\051 \072 String) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 108 288 130 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+410.7 189 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 217 Tm
+(CheckOutCommand) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 421 198 Tm
+(Command) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 189 m
+698 189 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 174 Tm
+(\053CheckOutCommand\050BookingService\054 int\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 160 Tm
+(\053execute\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 146 Tm
+(\053undo\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 132 Tm
+(\053description\050\051 \072 String) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 98 288 140 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+758.7 189 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 217 Tm
+(CancelBookingCommand) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 198 Tm
+(Command) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 189 m
+1046 189 l
+S
+BT
+/F3 10.63492 Tf
+12.7619 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 174 Tm
+(\053CancelBookingCommand\050BookingService\054 int\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 160 Tm
+(\053execute\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 146 Tm
+(\053undo\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 132 Tm
+(\053description\050\051 \072 String) Tj
+T*
+ET
+1 1 1 rg
+n
+367.076 821 35.848 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 373.076 826.4 Tm
+(audit) Tj
+T*
+ET
+1 1 1 rg
+n
+361.942 826 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 367.942 831.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+722.7445 788.8 28.511 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 728.7445 794.2 Tm
+(0\056\056\052) Tj
+T*
+ET
+1 1 1 rg
+n
+709.942 472 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 715.942 477.4 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+879.442 671 51.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 885.442 676.4 Tm
+(receiver) Tj
+T*
+ET
+1 1 1 rg
+n
+709.942 493 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 715.942 498.4 Tm
+(1) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(HOTELHUB\056SERVICE) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(Receptionist commands and history) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(The history keeps undo and redo stacks and writes command activity to the audit log\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(Solid arrow\072 association     Dashed open arrow\072 dependency     Hollow triangle\072 inheritance \050solid\051 or realization \050dashed\051     Diamond\072 composition \050filled\051 or aggregation \050hollow\051) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(11 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+45 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F2 22 0 R
+/F3 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/MediaBox [ 0.0 0.0 1190.55118 841.889764 ]
+/Annots [ ]
+/Contents 46 0 R
+/Parent 2 0 R
+>>
+endobj
+46 0 obj
+<<
+/Length 8734
+>>
+stream
+q
+0.80174738 0.0 0.0 0.80174738 10 20.0711897 cm
+0.0 0.0 1460 1000 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+350 806.6 m
+360 806.6 l
+360 810 l
+400 810 l
+400 812 l
+410 812 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+400 816 m
+410 812 l
+400 808 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+350 830 m
+400 830 l
+400 870 l
+815.6 870 l
+815.6 856 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+819.6 866 m
+815.6 856 l
+811.6 866 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+758 771 m
+750 771 l
+750 770 l
+710 770 l
+710 772.4 l
+698 772.4 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 768.4 m
+698 772.4 l
+708 776.4 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+758 720 m
+710 720 l
+710 476 l
+698 476 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+708 472 m
+698 476 l
+708 480 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+467.6 512 m
+467.6 520 l
+470 520 l
+470 630 l
+467.6 630 l
+467.6 636 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+463.6 626 m
+467.6 636 l
+471.6 626 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+[ 5 4 ] 0 d
+n
+698 443.6 m
+710 443.6 l
+710 440 l
+750 440 l
+750 437 l
+758 437 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+748 441 m
+758 437 l
+748 433 l
+S
+0.32549 0.435294 0.52549 RG
+1.2 w
+n
+1046 482 m
+1060 482 l
+1060 480 l
+1100 480 l
+1100 481 l
+1106 481 l
+S
+[ ] 0 d
+1 1 1 rg
+n
+1106 481 m
+1093 488 l
+1093 474 l
+h
+B*
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+62 726 288 130 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+62.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 73 835 Tm
+(Main) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 73 816 Tm
+(Composition root) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 807 m
+350 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 792 Tm
+(\053main\050String\133\135\051 \072 void) Tj
+T*
+ET
+BT
+/F3 8.271605 Tf
+9.925926 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 72 778 Tm
+(\053createHotel\050Path\054 Clock\054 PrintStream\054 String\051 \072 Hotel) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 636 288 220 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 835 Tm
+(Hotel) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 807 m
+698 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 792 Tm
+(\055rooms \072 RoomRepository) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 778 Tm
+(\055bookings \072 BookingService) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 764 Tm
+(\055pricing \072 PricingService) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 750 Tm
+(\055payments \072 PaymentService) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 736 Tm
+(\055housekeeping \072 Housekeeping) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 722 Tm
+(\055reports \072 ReportService) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 714 m
+698 714 l
+S
+BT
+/F3 2.91939 Tf
+3.503268 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 699 Tm
+(\053Hotel\050RoomRepository\054 BookingService\054 PricingService\054 PaymentService\054 Housekeeping\054 ReportService\054 CommandHistory\054 AuditLog\054 EmailListener\054 SmsListener\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 685 Tm
+(\053rooms\050\051 \072 RoomRepository) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 671 Tm
+(\053bookings\050\051 \072 BookingService) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 657 Tm
+(\053pricing\050\051 \072 PricingService) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 686 288 170 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 807 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 835 Tm
+(ConsoleMenu) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 807 m
+1046 807 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 792 Tm
+(\055RECEPTION\137OPTIONS \072 String \173static\175) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 778 Tm
+(\055HOUSEKEEPING\137OPTIONS \072 String \173static\175) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 764 Tm
+(\055MANAGER\137OPTIONS \072 String \173static\175) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 750 Tm
+(\055hotel \072 Hotel) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 742 m
+1046 742 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 727 Tm
+(\053run\050\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 713 Tm
+(\055create\050\051 \072 void) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+410 332 288 180 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+410.7 463 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 421 491 Tm
+(AcceptanceScenarios) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 463 m
+698 463 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 448 Tm
+(\055roomsFile \072 Path) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 434 Tm
+(\055out \072 PrintStream) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 420 Tm
+(\055passed \072 int) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 406 Tm
+(\055total \072 int) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+410 398 m
+698 398 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 383 Tm
+(\053AcceptanceScenarios\050Path\054 PrintStream\051) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 369 Tm
+(\053run\050\051 \072 boolean) Tj
+T*
+ET
+BT
+/F3 6.118721 Tf
+7.342466 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 420 355 Tm
+(\055create\050Hotel\054 int\054 String\054 String\054 int\054 BookingExtras\054 String\051 \072 Booking) Tj
+T*
+ET
+1 1 1 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+758 362 288 150 re
+B*
+0.898039 0.929412 0.956863 rg
+n
+758.7 463 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 769 491 Tm
+(ScenarioClock) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 769 472 Tm
+(\055 visibility) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 463 m
+1046 463 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 448 Tm
+(\055current \072 Clock) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+758 440 m
+1046 440 l
+S
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 425 Tm
+(\176fixedOn\050String\051 \072 Clock) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 411 Tm
+(\176setDate\050String\051 \072 void) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 397 Tm
+(\053getZone\050\051 \072 ZoneId) Tj
+T*
+ET
+BT
+/F3 11.4 Tf
+13.68 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 768 383 Tm
+(\053withZone\050ZoneId\051 \072 Clock) Tj
+T*
+ET
+0.94902 0.964706 0.976471 rg
+0.729412 0.796078 0.847059 RG
+0.8 w
+n
+1106 462 288 50 re
+B*
+0.862745 0.929412 0.913725 rg
+n
+1106.7 463 286.6 48.3 re
+f*
+BT
+/F2 16.2 Tf
+19.44 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 1117 491 Tm
+(java\056time\056Clock) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 1117 472 Tm
+(JDK reference) Tj
+T*
+ET
+1 1 1 rg
+n
+588.3525 871 38.895 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 594.3525 876.4 Tm
+(starts) Tj
+T*
+ET
+1 1 1 rg
+n
+709.942 773.4 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 715.942 778.8 Tm
+(1) Tj
+T*
+ET
+1 1 1 rg
+n
+709.942 477 18.116 18 re
+f*
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 715.942 482.4 Tm
+(1) Tj
+T*
+ET
+BT
+/F2 14 Tf
+16.8 TL
+ET
+0.070588 0.407843 0.403922 rg
+BT
+1 0 0 1 62 949.6 Tm
+(HOTELHUB \057 HOTELHUB\056UI) Tj
+T*
+ET
+BT
+/F2 30 Tf
+36 TL
+ET
+0.086275 0.152941 0.215686 rg
+BT
+1 0 0 1 62 917.82 Tm
+(Application and console) Tj
+T*
+ET
+BT
+/F1 15 Tf
+18 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 882.29 Tm
+(The console provides the three role menus and runs acceptance scenarios against isolated hotel instances\056) Tj
+T*
+ET
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 62 18.14 Tm
+(Solid arrow\072 association     Dashed open arrow\072 dependency     Hollow triangle\072 inheritance \050solid\051 or realization \050dashed\051     Diamond\072 composition \050filled\051 or aggregation \050hollow\051) Tj
+T*
+ET
+0.729412 0.796078 0.847059 RG
+n
+62 36 m
+1394 36 l
+S
+BT
+/F1 11 Tf
+13.2 TL
+ET
+0.298039 0.376471 0.454902 rg
+BT
+1 0 0 1 1370 17 Tm
+(12 \057 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+47 0 obj
+<<
+/Contents 48 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 49 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+48 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1980
+>>
+stream
+Gau`T>BcPr&:XAWQq+W`<KY5m0t0'oe#(rgSpb;H!?9^(MieAkDZ9U[+Dg*5P"VA%j2;dck436Ybm,4.r:&iq1]o^siSAhj>X1CUmP5U<O)P^*QkMGc(]ncL+ESnMAL%DCP?p%6!9_T@a[A2oa*DIVoc],2(5>ZlnI58$:2XN#K6QhH,`XNqY2PGFKD=a1e_*NAp%`q'$K?OXIVo%<^'Hi/g_5gnJI1c?U#5Aj6LlWQo6:*)r3bFg;C*Y?-;\G?Wurih(i'!O8#ds4jKcnXgZOcUCS1'ZOjW82Hr=RV;tr!C!,g.HN1+-rdII.@f<O=*54^%')9qY;a+FJW@<cJ`Xi$Y7%:U.^JmNa;%n.=4BOf\e$8+ZELUikY`]l&$4/^thpJE<;.KO$QWs111GB7=MX%[!f$;\YfN]1&qo?/hDV[@H+YttcT)@]\0TBjojP,9_r=CTId*=<jOrt@Vd!;J/SG6>V_`X.0nk'X-EE2ei>0C'c<.:d#q!2#FU^sj`7AQ2gK!"1&RKM&kDDr=mP_i:>oQpI:2mbfQb>,Y7c[&k+jn)0[Fq,L8;+b?f$i>icRP(3TBKmo)h>eOjacrm2c2)5I$\=M#H'BVXu8%L6O2:k8h[8(mhK$>JuEWiVfG6>n+@t6d'Q$G[bHbO"KpDhu<\;qb!&2B9u4\!5-A-:lmmKLZ9Ja7<cq9WUp/:-2!Lqh>;MM??iJ1h(iA8)67\EhT`#/+sK7\h#;>mlZc0E"$iR]@WK:O@_L@R5@'a#rj^2OiB?JGXLt:D=CZAqbSEM(%ZGOi+PMqBT`"14^6fb=#q&Y"s6H-*`EB0\S>#?KGs9<\kV52Ks]r,lh(]fc6b:^iS+1EMRd"BpC-4#C/"4[SLl)\D'[oi?jfqKeGT)S`k#uq\tK@\@Z]n83YbH[iB*a"B6(UmH#nF<+.g/*X>,4CG19nn.>auDI_)^p`k>56G^2#h?/D/6'ona_t0Xi5f46p*`DZclSu@ep/mt1p&S'p(\f"IFFfZjPU4UfT[R_k(I?*,+nLfspRuXR=Bp^MFWW+);Q'3/m*d;Qn8W@gCsCK#Y]Bs+F0s%r)2b9E1u2u>)!o,YN],^U)[fs7C"jB-rtUeJCT=(cg1LK;+u?!.dlm)h,Yqf)9o98Nbf*Nrl5$KICONM90`-d(Z3#c'&D7[IDM3W;\:Q"Z0tk&B4KeDA1k_d.W6J7YX2Ik9_C-ke$k\+kbnY[B-GO&0OWYEn>$-2MWh4E7P-eGM$*ogI1[SBiKYod_UM6#DiciqYla<Zg!M7kF:@$TSjAW,(+&pB8lL!N>\F16S-d,#7/o["X<T_Q3IL*ZPe/1ONbEPsfa:*Ai3@+E(`8Nicbj*?d&:%rh7R++*LMEp\DS3\eJ>L/bC1Z8\16c4_SGu#:[gP)jj_ZnROAo4<.4Vi%nldm]!sq+P'PW`r67qYDQ^kmRIXLU6Iq>mh>.+Sp?%F`U<1_h,&>K]Nfu.rlYhV(SNc*3P7LNV#Z:XIBG6b6Pl[5b%%r5W'*=M7,'>)Z`1pP!!pXT[qFh1on9/#'V_d7K>dt]gNI1b1iKt>t?Z&m2r`,]dN^"S>)d3999X2XeB,1JnnOJ7Ta=g?1?SK:pi9%REsq@+VE13a(s1P%l7(EVs=4IR%NVuXa_*nr:gYI7aA&D&4'g]ba'FI'sEIbq,`08K384`&:$;Y]8ueL8Q2Q)$`e7CGUuT"nT4R;HA<Ka%6QOa=lQN<^),'jqQ)1`MKUM<0f-c\>TMo^LCh[_<fd=s@'H5M4M>0:Dh^MQ74"Unm3C=Sj./Oa]u9fQ8U<k4Gg2NqVklYgkBrc/uT2at0Hk\krcf`qa:BcgLjtmrir%8VTp$[]OSN.im=^,_,rBhh^&D6R%ND`j?^1(<;.@@dRSkYl0NSkb:8MhBW?kQccS@7AYA,3PP95q=PF%hVnM1`Sg%!24T.[qtfR:3e"rC_)6!$V1VKVb:E8sS&^8%*d$a9mp@ZsPaD~>
+endstream
+endobj
+49 0 obj
+<<
+/F1 50 0 R
+/F2 51 0 R
+>>
+endobj
+50 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+51 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+52 0 obj
+<<
+/Contents 53 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 49 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+53 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2105
+>>
+stream
+Gb!#\8U&oI&AII3bV@@`&HW*EU[:%GqbkJBR.cX8!0NA]Qm<M$G5Uej!,7U"]gV;Se$C?P!+tB2/Dku0Kcb(/7iB*6#k'rRTFA[t:ej!'TAV8j&BhC"hZq"Mcf_b9[KFOB>YN?S#*bQ&2IYDS*2hW\g]]@8M!kR4KGhG53kc*_']-[VE>Y9Q?c$_gVW#LLMpp_Uiq):((C7cAppQIR]?G>H:ko4E!b'SuI<Qs'q-'q<'6h&n`uX64MDT'G;()/@MDC$!"X9#$Pk-5_X(R9c[P?Ce-'nC[fP+WK=t]7%Dru@bKn?]6gEh?AN-92hRo$dkPi7O_"T7iseXIfA[\HjL8d/Cf3UG<<TeFqIPo2;#ohfpKhXl+_,)9h\nqDb,.J8KH,T;cCr5^:G'-`jAAd$7'720678:6'9ohrZ$O];jYb\"/^Q:YLc`T"V@o?BtS<@L4uATB;!1:$ojr2a@8qh3[-0sE7HSX4kGY3t4QeM9:+B$aLj5Z7&?A1Gc,oTaUZZpnOn)0bPP<165LTLu^0R>=;G1/?aqWLM9NPtYag%lc]<G&@.bf^,A*=3'I"apb^'<&7A_3/1Qd!cFeb.Pmu'[7DH==jb_S##Y-cU/IFi>=Y1d4KoZa^u_0LijX\-W-7o?T7LMDp'_oKiu:>m!X)E<r9]/NE%*+<9F');0JRh-TlBsM6@?;\jYZJB[4kAJq@"5$_da&&ak)%3,\&rVr@n?k`Da6t*@ojQ[!S<:+4K/K%BL;,K,sHd0"1(/VMgETe4\OudCp&2*g`(S-N`9ern+m_EAo##bBBs@D]Sgd5Xr=uo,c:JS(pZk=CL&MB\EL80.+8N:_(FqMP6C4D,!=8Ec=he/.onF-l*YhC'W445+7?2dT.kj/A@O2".M7uc^^3Ph%ZNIaBhI9qs,4*;f72(Bg4jO>`=f\gCT%SR+Ln!4d,Fo=Njp_$80PF0kk[B'ppoF*!dAC>K!rE.PMAjn_&^8Q[KT:3->PJ\6/iCCVE"E0H=4g@'`j@:0!<W]#IqD;M9-?EVhU[aWd=You.4*oj+\=LC,?"3.Xh?ef^onLHcSHY6'WB,\jljY`,XWU#TgFb0S&SX5Lf3(.dSiq8k[o3HP[h6.m&A/*)k'cK<m'j\#pR?V.q19l5\g+mN6sq&ZiT_5Ha$PK#:,EGUJYPc@k;6)5s.q&F[P=YSic/cAH8.Z'u;R?TkdX#eOo8Q7+@p6'7[H5P?@`??d$/:U*jX"EI@)msgd0gi@R>L54WoKu%s,(->"+nX0YaJ")"8T*B'r[W#oO<n(q2gDtA,*PZ):ofU]Rotk'9DmUU;7(FmSb;tuQcE56Rs)C;&uCI(ft1ti]"A<9X%KY'_a?X9emX-eh;Oo=<=n[;h$?@gS%Ncmcs_,'H*UQ'7rYq2;JaO>Z;>*A72"E5D>/eAW>EY>7f2n(227RLD+NFRiK4VpL<=+"/is40qOd.Y`',^\:[IVSQ-)j].8Z8o(;m*<Tk:%9o[1lV01B(.:1W-%ndukN-s[^PL;QNgH3?DTC8W(c_[ItJ[-pV<aI546+0HpDeKEk]%:r@[H&"1t*HR`MO_XHu9a#qeLX5>JR,bV?5J**u[ga$-]E9_Kp<'rIgZ%UNDB8<@6#9eX/[O"4qcT-mZaR5/!I\Jn_plCElm^cDfLYG5);,M$WP:@d^G,6CKW*en^k@LV:U_+J:##%W>)SND+,UbXSG:*e?k@I\Z9mY.Im-Lnm`b/g&!%%.Ois];Y2k5,6h35ODfuE\d0,L>6;DVLMdD?uk)$8D$"qnZqplZ4)k$D-6kPtf+2A__;,[B:Z6GRGl83#,*RK:1'T\qS(6Qc5^)H<QGCtlSYpFQ6A(5@Xk"5,EQM4\,2=0g'h^:V7.7gh.aIR(P`GcFBd8"Ds'NT?-2UL%DG2hBDc#bPjISFZh+uhQ/4OXJ`R(,U/&X3Dk,F2'K8A7#brZOcQ:l),,FhOR!\u6fRC>S!-k,R)nI5ec8;"k-Kk('&;kkA=UcOLK>RbEhe]T+;Y7lSDMe!=I[*E/\f0\PKn#]A#VV>^)bF*RECr6#BH]YhMYB@Dd"Qgk"Gl'L;R0#M<i$6FeU9FK&#L/c4]lr]BErR(Tuq%nWC@tt~>
+endstream
+endobj
+54 0 obj
+<<
+/Contents 55 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 49 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+55 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2165
+>>
+stream
+Gb!#\>?BQ=&:Vs/Qq+T?Wg8$^"A46Y5aT!m&)DXf[S4>Vlr:Dbq=jbX[W?5I!ZTG<P66YPNFq=BdEEtZZLHi8Iki<2NTf1':0^V[&U0U0dB@X5NL8g3D@dA#/3e)irG@<VOLcMO&ODp+&Y"V`"S9:`h=8Ps/J\It5gbgV5+^P!F@P`_j%0rUhd4dXT>o:/LT@bFkj%;Vr"DO!;"UX6)gK5DM/cUM%OWU5lNQ.&?4gka[`uJPH<kGXDu;S[AQ)N4VK>m>?h3cZl6^CZr@FMp2SQc7FRih=o-B<.NE#P:n9jL1TUDf$nl2Vh[9lES>Blj^>T6lm;`n18hBJH*2XCjND--&T(5:J,N-:[#k>cY+a=/npFc^s<,Dmh2RX%>E4.?tq9POG((LWIQEn4'UB:2`Qk]g:=pel.0A;uGUafD_b&p'=i>J5AdS/3am/VT*Q[c6T@poM*nEomMZh6iXA,(D8H3F,[F/2#[=C26q82d;g@6Satm+\uXXYb/Nm@a*k&VT0e<\f!i&<98a38>B-2q(s^MA85j/8p#LkY.h;OTOfA;d@?4R:lU@U]$Larnuf+"=Xn2V(I`H_(Jlq:=]q.dAF]n4Ol(7K2!E0%X>f`O-8J)e^.:8:%<t^Kr&udo@^*a*qX6Li.'"$`QF1:-D[(oL:1srCU$)3:LMn8!\Bb"MLWO]:/kiF%F,m"a+g@8s]brPa5=^8i=l?HD!oZ3nVq[+A$YU#i*r=sV@"_^48jYM\@6rr$kJ(G;MPST@UJPnTL(HElbYqK>DE&R7aF__rM,"4t%UJ4[)t_u\q[!d>3IC*!\X(+\>uDjT='$(m)4`ql)P&"RcNcu-crgjfRpmV_?/OH]@@hfE&t4M"e&@e<_uac`!ZZ;n*O_2gma;o3)K0[;>OB3:$Y%2gL;B;>Hs[M=&.+$q3ge2^/ags@>5@"3C9X>]'lGP9*&Umo3\d_4VDH`/Z<>TE1cS1C]a>gtosJkq!U5NfJH-:5NAJ8.7hi"Nq(b';FOSjW".`DI/u9@rDH=\C+lXY64LjD(93jp4Q/CTcXH:cJ`Z2cq_8[&s[c"d%3Gc,`%VNKjXCD>f5dA-qmU@\!(P$.6qrU*&0Bq>Ck09]:)q3)EEJ*264.+4,j5uX'Oqh[,o;XB?R\8IP;H'!moaH70bEKY[f=HSUP>nP[*IX>J-qc"GMZOP]l/:jS^hN'RX`uLUE<:g_YUDmh:?C4[bN^+n0:\WP2-$JX:p@S8A6GEn7d"bHkp*-?g=?^P:eE&WAP8=tJ1gD,hQp^Ec2rY\3Jehun:iD;]`P-]7ihRZCY$U?/Wrkmnr>Mup@0a*9I>flYqlb.b@UBUn__TZs+lRq"\7u?E%5K5TN.h>0klmrbiWNR(8Ut*Js=fMWG5%O3Li.-q'8Ir)M[uE02XR?[^fRJ7ui\:=g"WVCR`+Q"Z=l/D#m6G/!W>LJYlW"^>uXaMqL0E'X,`bLB()L,"6M]j)L,TLP-Ncdokk:9S[UXIBUe2]RZiN^M00G@9b.b.!e13e9*X?<:b!tat,2?P3321/*(sXpaZ3#HU^/ceR&GgEu1k.C&nCb(<tjefGt[]E0B@o9Nn)lQuK^"8__,6NG.7hMrAP#D;0GnKR#'6IeZ#Pc%W%1,4*"2p(OmrF;*B"EcZ8/c5WfB-5W`0>jOVf)-4IIWak-@b+?Jm=.OHG%4AcE%J)M*rteEoRJ8FY3[f:4QEIh\o??(&YkP'^@!j&L7AhdLQRYg!)Yrc3"S[%Xd$un2mB&pHqK+-'lWYnOlY(D5%rDHO5']=?a:3"biA&/_i[Ba0E0dr8p4<B4Jn*b)<;9oS5nYJp9"gq^l"'g:0S)tGO=+h:XLH,80n&pZ\?%Ck+ZT)%1Ps^0qhE-D3d+<j9.A-O7iCWA?4Y/Lk"WnekLd@U\RpR1BN#?AA[F_^:,[/Bb>#QtN6?_p'MIEh`n\7UgWQq5IbA^CFS9#BDN-mWQ(DUf4Y8rXhQ*ZI_7uka?%4%upVtRAR\]OHh\]fpMR]fH,?gctFd!Vq5utbK>bRmW_XZ-Vl9(=nRErURUM7<C?]P")\sVf:*Vij^l1TnX*$CHmR6/[sG&"P:neCK5CZK-\n"itZng6Etp%$Q\&\Z*>qt'@.`AP?D3W&I'q/u=g_h:RKK8Tg.]iNbQrE.On_j117oIkaZ55Y~>
+endstream
+endobj
+56 0 obj
+<<
+/Contents 57 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 49 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+57 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2177
+>>
+stream
+Gau0Db?!@g&Dd46C<>O%8,^eM$%rHDA0?NDR71^'ZJ<G,ZK+P3*9QSMG"],P@[kE*@kb9cm]*kk\g:)]52:T71SU(h5(;Y4"[s*aMCFFsdTJD7NpjJD5YO1eTVVB66QrD@*S;rq34E*;'C?Q?kO%NV,<p9P&;1'Q1HP;SHl^T`IACf%;06u08\a-kUPmG7VoR3(e`H9ZMLJCoTog:=_KUiV=+lGE'AW6^Y:!BS7]r!"gFUtL<cTjO3h<'<>c1"s;4N\]OcPE%M<!$Ql#%0TK9`sI;5MH_?..WIoBE&!maD$!o"G`"ffo_TF1fk0Y/E?B$o`Jf*0L^;icm^??)*'M.l@)rBY46D]duX@ShVbD34[jd5\ID_bmnI_a7,1f`M1e)>0i2.#,-8r:2@0aFe$r\(R.VRr)Qm`jqQ:CZ&82_q%KBC@pI;YYh9kKWAdt$?9HS[;=!Rr0d<P)Fm9F5[@e&hLG[C8?];:tRc<RX=r*%NC%oEr^!>r$Fj$t&<U1Wr9+`LMeGpf=MHn']>*kF4d@IrUl"gi/Z!39'o[mR)D$QrEC:-#Z:jsu7>gIa^ZaCMoJ@a<$nnFu]*1*D0\tccA$;IBY\LSHg;qP6O6:VRp4lnaHrqcDFS++[^,@'=hNc6$".8kdbTW)Yr@DE;g*!qY4k,saJpQ`qdqTFBmoRQ<koZ9IBLM$RFKM\^\7`3(:J)JU,gho;VT\se&&6j>1];RF.E\MlI"6lq%+N%hLGe1d/=M!;ul21D]ls7H>j`GJ4/1TO'M+4Fpf4?SF6&Y66^#/p*[9Z/]EO.0;\*d.#fRKVqCj?.>jd7Q-JPd"3&"5fo'm'.sFV73pQJ?`>f_''O$X(p[3-3TQPn(dgQVpr[Wik-ZkLs*>h;(1QfbtoLWi7-]JeINlB-lcr15jmbe<BP\?u.C.$SoR4bi,/&&XoT>lj4QgUXa15VL16H2P&\.&g_MSfo/I'*;>,C!Y=e2=N=t*L6Egb9/Nn4@H2r1]E:&i0ujaFp"bnMrFW8m?j&*oSm4iI/TN\:>#Wi.Z]0mQ>QC=Sm@4!3^SQ;WQ.@&r?kZK2jL@ZTbr>/*..q8bDlo(:VHZfY(udpo`?H8M3%]8NB9/:q=_:IqZ`@qZB%9A/fc4;RFT,SD70RYeIK>8IGcZs`ae[WuGF'#BDfJMs9b/q!%.5k$F,d@C(,N7qhAC!@9(eQ!i&!GF5,>24Zm>fE.S?.[OVmu%NmsFpj2j]m1?"nU'p&ETqLqfE?Uh+r$XOKfZ^Gfc-,eCrd;u'HoP33nOd*'H_Ju"!Y:m<tj1^6_jVgm]/[@E#b4NBmXI`I$Gc(Q*MpW'k:ulYZTfZ84A4giQit;@DA_P'TIS(SV<lQZ]3$%bK0YsHpUJZ=IP?UM/G@o=+qp#44@5G6?=l!*-&S$8Y'?"-C@1UHmeY=tir\I,aSj`o33m2@30!.9m!*%C:<])>>c7'Ud!-1_p>68V\[9=E/gL6oJ8Q!]8kKJh\p45Xr8TW?&=-+d]`MOOnqiuP43+:j)-(d*?i>%#L$K!\1NZKj?S&s[=*RIIeea3p.h`np576n6'f@!e6)BL@^L<<Pc]cb]1jE:u$B]uO>eCInL%/Wi59X1ET.U52?J1X!dNc=s!],GgX:V9XI1K]IKkr`DL_/d(t'LAUQ5],1_n+pA&`%^gmI_UPZYI"F2%/2#^NTA@K^#Ij[s.5#Q2u3d!Nc6</,/5f!hS<Q:%_W5m_O$qgc=TK<7HcH6)Y1HD79<aObZtZ)bCJJ'-E^gL_8O:b;W5&nmi*/G/PV7]Q)*G;AKg;A`nR0F_7MtM),LW18AF=\e$Q7notI\NE*3IU+#GRWIk*:_4M=D7.+u<qfG$1>I<D40/UXfE1PX;R4(]N$,GmD`X7r0-)X<Mf7Aehm`pt%*bM._r]@\n!9".LiW1*%j9KG![_56KKc(\XBTO/uLKt)lIW_`/7/jP_GP=r%]$hnH:c;CL7P0;O;ZJr<\o3cs?:!q/4J+]1O1p[5ea1O)2k;-$el.j"n9ln\,=YgM05kH9#!9<)Vd"68+!N:F!?,[J:;<fUpgQ`Xg"S'_eIc!L3G7e;MpFWS:mLT.*+A>'C)S-2PDJA/]7s5"e;E8R>ZL7jtU9h&d2^_#c&\js`L)42Ll-n2Ibo^Sbd46sU^9VGZcLIr7=13:RaVIY?HlDnf?[6!f~>
+endstream
+endobj
+58 0 obj
+<<
+/Contents 59 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 12 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+59 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1802
+>>
+stream
+GauHLgN)%,&:O:Slq;!@N"(mLYC2TT-ZNVY,0T@aVCsV,8[M'@+ikr*q^qk@U0NOM;GK_l;oAaL^tH&P?+JnOa#3m\*8l2Kj&[kC'P7_l4lX<E)D5YM`!IGKML]qH(jSe>=\L8Db7h48K'SjON6l_SNk;E:07Ya"8/0#Tb]4PKS4mR7!FtorEdIEDl=)N\qXFK.Qp&7OKs_["2"Z@/5)h]A#^-(g$9HaOUoc@@K#?1;?tX>>,bhAcOU+d?.!V"LeM6dZUq>!1M5M.:3=7f>nLrJI&<fq[1ak@&T*64l/rXBm!V]iU/1h";j^1"rfi5JH7-8'LM)frVl]maFiC:nH3Rk]FMAh_Xla0bD!n4"pn/KlUE`/3tR&AhM!ieh-YrU./&p7+fW7HnEa0`Gu;/],k.(N5bhF`!)(m,:RTCB/lMbb?[\$-FqM]I\qCcT<506E.s$G@S#\_oQj"EXa9d1BY8!K.bm;1CLqO@GdD&\?E9,-b,i>I>^dn]Pg<@HG=ZHg2iJ7),JR&,19t7(jI&36a1^D5aHH2M&+>M]Jr4\@u_jh5]=A*7_46N>!OG#k,>_]LK@^O^VD7VEF-))?g)Va9D-8*S&CGZX;<I'roC@UWO/fW`NE=oqmA43C]Ank<c8bC=I*P(k&L67)t;tXAWYEZA)o/Me161%!KO+_YotPi1o0?l(BC%Z/:Q9_beC47)L%.YB*Rj^pdJ@'EdA],]tREK0Q63C>B9pTH!`D;#eac;'4:3)me]n%t'=hTe'M`S?n/u0O?TT]V!u3mU0d+T([5P:l@P+D&2'rTe&sQnhfD$BpR?9;omC@8Cg@EDsN[)P^!n:`%9AqqOfp]2Q0tQ]r2HV0cER.UHVp2h%b"1o>b*ZBT3O&@m\d`n#,r2)_jn@ok0Ee.>>FR^P<Js$ZXc#&n**S@N?-8EbtUKKWk`rFc*GO=/ji'$uV'Wl&)"E@:sLnB@9Xg\tJ?rnT??;79`i,"u]phX*(6#I3UQP=\!/^2aUGeFbJo5$E5,8h<JWsUF]eb>X*GmT?QKo`l#35nrGUK?KBg,=Z7C#;-%_o?p1\dp:WNcC#@lpe2AjFoc;[9(ot;#Z.dl:%+pEp<ICH$n3@X,N]'Q-bl[+CVS\'U<)?V0;(H-NHnS>YFs#EP:[3[I3`nJ/hIn&_&3O)]K%2/u^NB4Vm=g]sF'_.9^jTCV)P&;#[CT?9nK\m1(\0_o;&Hg6[N"$8LO$IY5C`2S"W3Q2Z/L4#K';);5dkrU\Ec=#FD#f`PkmXi9@P.i2>?0dj4i8?Y"8Dgme7S3ZCk_-7MbYH>N=s?=k/f?C#65)_S*m8MG=pW4(>(T[qkqk1po&4f6iW:)[_WQkgMji]K)1@803=p8jZD^^0sdY;u?\U]L&2DPBeOsZ4%SKR]e=?lpuIS,T]-gH2UIsU#b5dEK2Lto<TWHY)oHbWBi.eHB'_5/7?5D9Tl8@-a\c[]Zc&3@G@_X.U<es^*&im`EIHtg44WQii=IG$u`,5\i".rFbUCO2>5&:>[SU<qe]W9$*LgU-fDHkE26j@<$UP=SN%)Kf(`s'fGnqY)<^]El4ekHE;K_>=-(N'#,*hD1J_f-jO.jAeIle1^&M?uZ9lVbF0(8Cm+\"61WLaDm0hSOY]9C$(*DjOgEt!><!Ht==?s9N;WfT9J,Afm-6kXlV!mj^bh]1lgk7t,/dO,=EP<IB8Y=?hE``a'fuu`EhdhsWUm\);4q_KbDKY2'Hh1ZhH2Zmn*!""Rp[[nKlLfLKq;L?$k48Ie0>*qS.;b8T%V6H2k6SpP[]/$/%k%AWr78>d~>
+endstream
+endobj
+60 0 obj
+<<
+/D [ 4 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+61 0 obj
+<<
+/A 60 0 R
+/Title (Contents)
+/Parent 62 0 R
+/Count 0
+/Next 64 0 R
+>>
+endobj
+62 0 obj
+<<
+/First 61 0 R
+/Count 5
+/Last 70 0 R
+>>
+endobj
+63 0 obj
+<<
+/D [ 10 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+64 0 obj
+<<
+/A 63 0 R
+/Title (Part A \267 Legacy diagnosis)
+/Prev 61 0 R
+/Parent 62 0 R
+/Count 0
+/Next 66 0 R
+>>
+endobj
+65 0 obj
+<<
+/D [ 20 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+66 0 obj
+<<
+/A 65 0 R
+/Title (Part B \267 UML diagrams)
+/Prev 64 0 R
+/Parent 62 0 R
+/Count 0
+/Next 68 0 R
+>>
+endobj
+67 0 obj
+<<
+/D [ 47 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+68 0 obj
+<<
+/A 67 0 R
+/Title (Part C \267 Pattern justifications)
+/Prev 66 0 R
+/Parent 62 0 R
+/Count 0
+/Next 70 0 R
+>>
+endobj
+69 0 obj
+<<
+/D [ 58 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+70 0 obj
+<<
+/A 69 0 R
+/Title (Part C \267 Verification)
+/Prev 68 0 R
+/Parent 62 0 R
+/Count 0
+>>
+endobj
+xref
+0 71
+0000000000 65535 f 
+0000000015 00000 n 
+0000000166 00000 n 
+0000000366 00000 n 
+0000000432 00000 n 
+0000000631 00000 n 
+0000001554 00000 n 
+0000001605 00000 n 
+0000001712 00000 n 
+0000001824 00000 n 
+0000001929 00000 n 
+0000002131 00000 n 
+0000004610 00000 n 
+0000004665 00000 n 
+0000004773 00000 n 
+0000004886 00000 n 
+0000004992 00000 n 
+0000005194 00000 n 
+0000007439 00000 n 
+0000007641 00000 n 
+0000009440 00000 n 
+0000009671 00000 n 
+0000009779 00000 n 
+0000009892 00000 n 
+0000009998 00000 n 
+0000016586 00000 n 
+0000016817 00000 n 
+0000033016 00000 n 
+0000033247 00000 n 
+0000042775 00000 n 
+0000043006 00000 n 
+0000052024 00000 n 
+0000052255 00000 n 
+0000060279 00000 n 
+0000060510 00000 n 
+0000070932 00000 n 
+0000071163 00000 n 
+0000080620 00000 n 
+0000080851 00000 n 
+0000084541 00000 n 
+0000084772 00000 n 
+0000098780 00000 n 
+0000099011 00000 n 
+0000108351 00000 n 
+0000108582 00000 n 
+0000119819 00000 n 
+0000120050 00000 n 
+0000128837 00000 n 
+0000129039 00000 n 
+0000131112 00000 n 
+0000131156 00000 n 
+0000131264 00000 n 
+0000131377 00000 n 
+0000131579 00000 n 
+0000133777 00000 n 
+0000133979 00000 n 
+0000136237 00000 n 
+0000136439 00000 n 
+0000138709 00000 n 
+0000138911 00000 n 
+0000140806 00000 n 
+0000140855 00000 n 
+0000140942 00000 n 
+0000141000 00000 n 
+0000141050 00000 n 
+0000141170 00000 n 
+0000141220 00000 n 
+0000141336 00000 n 
+0000141386 00000 n 
+0000141512 00000 n 
+0000141562 00000 n 
+trailer
+<<
+/Size 71
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+141665
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 62 0 R
+ /AF [72 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 72 0 R] >> >> >>
+endobj
+71 0 obj
+<< /Length 24290 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‚jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^ºjumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:89293bb4-9596-4a28-b694-8245519ffc19   ¨jumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    Îcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnamekgpt-6.2-solgversionkgpt-6.2-soldwhenx2026-12-11T20:41:06.991350ZrallActionsIncludedÙ   ¶jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    vcbor•jexclusionsÅ¢estart 0*flength^‚dnamenjumbf manifestcalgfsha256dhashX pp°Iè1§ÅÎ}4å ﬂZhä%wJ÷ıs˝’!cpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:d126de62-596b-48d6-ad9a-4b6a6f677b75tclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:89293bb4-9596-4a28-b694-8245519ffc19/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX ö%(|„5ŸçÄçDÕÄ°l5æ«ﬂnöúÉïıü¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX 	Ó·s-kΩ>±}œ¶¡™>êÀ:–" ∞Aı°è,„Ahdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYã0Çá	*ÜHÜ˜†Çx0Çt10	`ÜHe 0Åá*ÜHÜ˜	†xv0t
++Éø0010	`ÜHe  ·àjPŸ‰ôU˛úh€£A:ò	]VË´Gπ2◊4˚∆M	 ÅÃÄ≈˚Ã20261211204107.28925Z0Ä	 ¯⁄ŸZ!öãÖ†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" üC˜§÷O¯ŒvÖáÙãèG'â¨0YÆÆÍú>0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄZ/ìÌ&÷ìπr÷J∆,„∫Qt¡ 	‹&7w«<ıÉ
+“B=C˜'Ö6∫”ÛÅ/,Õ¬ı∏„úfæ±u30r^3û—V›ôÒ"„w{_-ﬂ+%I≈ı⁄Ê"-§”3!s(Jg;∏˝L#éΩçY#∏E∂óù3?}ÜØà<¯1¯ÌJ∞Ÿ,Iê¡Cè∫‹mŸà•M∑î,MLGŸq•à˙,hΩx(©¬wã‰^T±á∑—cKN&µ;”»‰‡|bn©q5ÓÉcÃÆ—!ﬂï¥(ïc+ÜvµhÒß'‘∞].©(øERBád;“Z£ã^ûA%)ﬁj£≠ ÚV# Ä‹GŸÄï8IXñ“Õ/ ÏÔºëå„∞ÎÜ¬©ïzÙLÊACb∞Í?ƒõ)Åô‚ 2ﬂ?\uØÕßıæÚâû6Åijˆ*PSÔ!z@èwJd{·f”˜≤ÛÎsÂèÉ>» £…ó¯ÇR\Îf&F/:êûÚ_,Û¯™4<erVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢mÃ†g\¿ÃwY◊UBÉ≤÷+20261211170845Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261211170845Z†20261218170844Z°"0 0	+020161213170845Z°#0!0	+0éY’Óª8r∏1Åâ0	*ÜHÜ˜ ÇÅ Hï∏7˜ıÙı£√Pﬁ)á¨=§oO"áSjÍCˇ?ù2≠Âcw‹!‰·æÁÂôàqt€êZ…∑ò¢MfœØ<ßé‘^|Z“~Ø-ÒYèNj ≤Êo˙»2ÂpÃñ[æ\Ò)òÕPÖB\RB.ÂÜµî]ÙàåHÙ¿‹ï sØ¸•¥òÊ[˜¿9+E™ƒ†ƒ`	:ÒT75j∫ö)jÚqà_Ã$Õ©¸ÇGNàLSÄ‰ÏZååHSÙÏE≠…–úR+◊ÍÃSJÎÌπ%«´üõQô≥ˆÍÛKÈ«ü™ò€∑Ÿ@ññãJ£>±áò'“˛˚÷ç"0œúiÉWÈuô«@¬˚DÊ"#óz•<:Øv∞Œ§„ò÷yÛ5≥ ¶≤¶îÿm∏z¥åXnqyù v>…Ú–_Jgn-aæNŸgJ:‚ÉOx«è( ˙(∫∏}Ê`ZpLb?Èu√˝–ù√y£∏8R≥¶C≠-@Ô‘˙+/∞Lf£Z†Ç10Ç-0Ç)0Ç†pßπß⁄!ıD–Æ≤D0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111802Z271104111801Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ƒ''â°mˇN/VrWa=XÙúQoŸ|	∫'êIªT#á"úˇ∑j ∏I:ﬁ
+%≈˚‡àI‡•˝∏oÊØD?öÛ[è…A≤“˝Ò3W≠˚è¬-ÍŒ $°|©ä3Ú˚JÜ∆/˝.:°ÁÎøçÜ±tæZãE*≠vµ-∆CÃò‹å›ÿI±ÑØzû°K÷7ÅÆŒùÕ›¿!òπ√n‡9ÍìlnT.Œ(à™6÷:%â>¡˚Bb„nüIàDÑ—£yëO14—º“IZ_Im/PÄé®/Ftp©»g∏BÂqt 6KVt∫√ı¬~Yø÷ÀÁsã*‘Êü"©<qtú‡n[9NÒûÌÖ°Å3$Ilˇ°
+Jg5+∞˛®÷	Uvl¿øz?0•…øÅ|îÚ†≠Qñ`#ä« ¨ˆ£‘—b]˜X`ß¯	e&¥R5Ï˜˚÷ßπ˜É Q©%∆BÖ∆”$4qD_–œ:TÖœ4ﬁSŒ¶&‰©l≠ÄçP¯—≥◊ºwY £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0UmÃ†g\¿ÃwY◊UBÉ≤÷+0UˇÄ0	*ÜHÜ˜ Ç ≈–]ıF¢¸ÎAgÜNﬂ_Î7	dh∆=´dcñèÄÜ>π>& W9˙ù^%⁄ÍèSm`0K≈Úñ˜P⁄\Í&ùµK£ªÏ ;ò Gh⁄˚IfØüŒù/—t≥© ∂;À<†6“¿-◊jaº á›:õu>âÀ©Ö‚ë’Ã∞’ı	Tt@œ≈E¯˜¸≈W˚™bÍπˆ!
+òóO' ¨o€èß¨2ePs°ˆå¿.
+ŒÌÊl‚£sÊQ.8íÜÅgæÕúå êØiÎè(m«õÎß˜ÎÖ÷∂®£@ˆ©∑üﬁÆo§6ˆ|V¯HÎØÌA}ª}¸hÅ˚Ï™ì$/‰z#≥&`ıWxïÅ ‡qƒ&07å]ëÑ—VuBøÂ{ÿU¸Ü≠Ê¯bÍ∞›5\îøÈ«'∑‰-7Ò>w±Dài|®›¸¢πÖ>H¥£€n^G6üë0ﬂÅ?:%˙Á1º»qÇBˇö`0\˜√ä=5o
+=Áe¡}ŒH82"HA‡˚y-—3Âv	§˘u&'Ωw%∏ö¶Xyaw«∫«ûK°µµ›â∞£0fG ÈÒh#©aJÅ\”≤©e¢∏´‰I˚gö∆™ÎsœÙâ±9zX∏À´Àïˆ˚|u>«›>FÛ†ws»nˇMºÅ˙Œä[!R¡Ôß„y]…√ªP+Ê¬Ê;cpadY&u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ˆY k(hDf0i0Fçnº4%ˆy’\=◊ª¸¡yPTÑ†Œç˛;◊¢`«Ωè3ƒÜJ˜∆E¡£ãÆñoFıw√ﬂe!.»O…ı∏i±®ÖOF*G®'BÍÊ®m∂2pæ»È›Ø±*Í4f]Â˜E∞ÿÿ
+≈Ê⁄bBˇò˚úQîb˙Ãi_•ƒ≤ª*…Vˇ<¯&VëáÌ@xO&f[ùoÂâäZÜf˚œL„T•ì˚Î ´ "Â%À˜˝#{ï«#π±!3oR∂π¢1)˘°*QüÄÕÛD
+uåü¬ˇpWöP¡z}ï·Îè}‹"úËC˙ô.â^5«WkLBË/
+endstream
+endobj
+72 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 71 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000143165 00001 n 
+71 2
+0000143317 00000 n 
+0000167710 00000 n 
+trailer
+<< /Size 73 /Root 3 1 R /Prev 141665 >>
+startxref
+167906
+%%EOF
